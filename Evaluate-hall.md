@@ -8,7 +8,14 @@ ____
 You must attend the entire course.
 
 ## Steps
-![image](DC074F98-9DD1-4725-B33B-6E5F10C01776.jpeg)
+![image](https://github.com/AmjadAteq/project/blob/main/DC074F98-9DD1-4725-B33B-6E5F10C01776.jpeg)
+1. If you want to choose the course name, click at (1)
+2. There is three levels to Evaluation of cleanliness in (2)
+3. There is three levels to Evaluate the adaptation in (3)
+4. If you have any notes, please write them in the box at (4)
+5. To send it click at (5)
+6. If you want to the previous page click at (6)
+
 ## Result 
 
 
