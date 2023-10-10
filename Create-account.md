@@ -14,6 +14,7 @@ You must be part of the university.
 6. Enter Your department / entity.
 7. select the option that best describes you: "طالبة" or "موظفة".
 8. Enter your password.
+
 Note: When you enter your password, the first character must be a capital.
 Or Note: the first character in the password must be a capital letter.
 
