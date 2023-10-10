@@ -1,1 +1,3 @@
-Y
+# How to creat an account 
+## Summary 
+Creating an account is the first step the user must take to use (Booking Halls). This process requires providing personal information such as name, email address, username, password, etc.
