@@ -4,3 +4,6 @@ Creating an account is the first step the user must take to use (Booking Halls) 
 
 ### Prerequisites 
 You must be part of the university.
+
+#### To creat a new account:
+1. Go to [Creat account]()page
