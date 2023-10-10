@@ -21,7 +21,7 @@ Or Note: the first character in the password must be a capital letter.
 ![image]()
 
 
-##### Result
+##### Outcome
 Your account has been created successfully
 
 ##### Example
