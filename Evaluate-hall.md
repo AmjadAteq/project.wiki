@@ -17,6 +17,13 @@ You must attend the entire course.
 6. If you want to the previous page click at (6)
 
 ## Result 
-
+Your rating will be saved and followed up.
 
 ## Example 
+You want to evaluate (قاعه باشراحيل):
+1. Click at (1) and choose (قاعه باشراحيل)
+2. choose (متوسط) at (2)
+3. Choose (ممتاز) at (3)
+4. Write at the box your note at (4)
+5. Click at (5) to send it
+
