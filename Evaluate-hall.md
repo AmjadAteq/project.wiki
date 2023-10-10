@@ -8,8 +8,7 @@ ____
 You must attend the entire course.
 
 ## Steps
-
-
+![image]()
 ## Result 
 
 
