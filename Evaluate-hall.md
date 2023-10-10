@@ -1,7 +1,7 @@
 # How to Evaluate Hall
 ____
 ## Summary 
-
+You attended a course and want to evaluate it to increase the level of the instrument in terms of air conditioning or cleanliness, etc.
 
 ## prerequisites 
 
