@@ -11,3 +11,5 @@ You must be part of the university.
 3. Enter your university email in the "البريد الجامعي" field.
 4. Enter your username in the " اسم المستخدم" field.
 5. Enter your phone number in the " رقم الهاتف" field.
+6. Enter Your department / entity.
+7. select the option that best describes you: "طالبة" or "موظفة".
