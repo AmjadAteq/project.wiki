@@ -5,7 +5,6 @@ If you have some troubles before the event date, you can cancel the booking. Thi
 - You have [booked](https://github.com/AmjadAteq/project/wiki/Request-Booking) a hall
 # Steps
 1. 
-![first](1.png)
 2. 
 3.
 4.
