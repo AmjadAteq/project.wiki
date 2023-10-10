@@ -13,3 +13,4 @@ You must be part of the university.
 5. Enter your phone number in the " رقم الهاتف" field.
 6. Enter Your department / entity.
 7. select the option that best describes you: "طالبة" or "موظفة".
+8. Enter your password.
