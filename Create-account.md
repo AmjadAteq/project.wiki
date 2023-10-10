@@ -18,5 +18,12 @@ You must be part of the university.
 Note: When you enter your password, the first character must be a capital.
 Or Note: the first character in the password must be a capital letter.
 
+![image]()
+
+
+##### Result
+Your account has been created successfully
+
+##### Example
 
 
