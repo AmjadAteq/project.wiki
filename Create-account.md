@@ -82,6 +82,6 @@ Or Note: the first character in the password must be a capital letter.
 
 
 ## Example
-
+<img src="https://github.com/AmjadAteq/project/blob/main/%D9%86%D8%B5%20%D9%81%D9%82%D8%B1%D8%AA%D9%83%20(1).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/%D9%86%D8%B5%20%D9%81%D9%82%D8%B1%D8%AA%D9%83%20(1).png" width="500" height="300" />
 
 
