@@ -35,13 +35,15 @@ Creating an account is the first step the user must take to use (Booking Halls) 
 
 ***
 
-6.. Enter your username in the " اسم المستخدم" field.
+6. Enter your phone number in the " رقم الهاتف" field.
 
 <img src="https://github.com/AmjadAteq/project/blob/main/3.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3.png" width="500" height="300" />
 
+
 ***
 
-4. Enter your phone number in the " رقم الهاتف" field.
+6.. Enter your username in the " اسم المستخدم" field.
+
 <img src="https://github.com/AmjadAteq/project/blob/main/3.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3.png" width="500" height="300" />
 
 ***
