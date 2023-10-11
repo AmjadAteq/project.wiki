@@ -44,13 +44,13 @@ Creating an account is the first step the user must take to use (Booking Halls) 
 
 7. Enter Your department / entity in the " القسم / الجهة " field.
 
-<img src="https://github.com/AmjadAteq/project/blob/main/3.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3.png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/7%20(2).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/7%20(2).png" width="500" height="300" />
 
 ***
 
 8. select the option that best describes you: "طالبة" or "موظفة".
 
-<img src="https://github.com/AmjadAteq/project/blob/main/3.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3.png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/8.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/8.png" width="500" height="300" />
 
 ***
 9. Enter your username in the " اسم المستخدم" field.
