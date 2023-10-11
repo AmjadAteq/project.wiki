@@ -22,7 +22,8 @@ The table will be displayed with the hall name, course name, date, and time for 
 
 ## How to see booking using search:    
 1. Select the search icon       
-2. Write the hall name  
+2. you will be directed to the search page   
+3. Write the hall name and click enter 
  
 ## Result
 The course name will be displayed with the date and time.   
