@@ -24,7 +24,7 @@ Creating an account is the first step the user must take to use (Booking Halls) 
 <img src="https://github.com/AmjadAteq/project/blob/main/3.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3.png" width="500" height="300" />
 
 ***
-4. 
+4. Log in as in the "تسجيل الدخول ك" field.
 <img src="https://github.com/AmjadAteq/project/blob/main/3%20(2).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3%20(2).png" width="500" height="300" />
 
 ***
