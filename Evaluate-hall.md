@@ -14,7 +14,7 @@ You must attend the entire course.
 ***
 
 2. Choose the name of the hall
-<img src="" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/15AD3715-7255-4FF8-8612-9EC08BBA5541.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
 
 ***
 
