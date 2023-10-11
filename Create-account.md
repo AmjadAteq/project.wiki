@@ -2,10 +2,10 @@
 ## overview 
 Creating an account is the first step the user must take to use (Booking Halls) application. This process requires providing personal information such as name, email address, username, password, etc.
 
-### Prerequisites 
+## Prerequisites 
 You must be part of the university.
 
-#### How to creat an account:
+## How to create an account:
 1. 
 2. Enter your name in the "الاسم" field.
 3. Enter your university email in the "البريد الجامعي" field.
@@ -21,12 +21,12 @@ Or Note: the first character in the password must be a capital letter.
 ![image]()
 
 
-##### Result
+## Result
 - Your account has been created successfully. 
 - If you already have an account, a message will appear (you have already created an account before).
-- If you do not have a university email, a message will appear containing (you cannot creat an account).
+- If you do not have a university email, a message will appear containing (you cannot create an account).
 
-##### Example
+## Example
 
 
 
