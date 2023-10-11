@@ -1,12 +1,19 @@
 ## Overview   
-When you book a hall for an event you could add advertisments.
+When you book a hall for an event you could add advertisements.
 
-## Prerequests 
+## Requirments 
 * sign in
 * book a hall
 
 ## How to publish content:    
-1. 
+1. Go to publish content "نشر المحتوى"   
+2. choose advertisement  request form 
+3. write the name of your event
+4. select the date of the event
+5. upload your advertisement
+6. click send
+
+
 
 
 ## Result 
