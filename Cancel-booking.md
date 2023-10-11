@@ -8,7 +8,7 @@ If you have some troubles before the event date, you can cancel the booking. Thi
 # Steps
 1. Go to Request deleting reservation **"طلب حذف حجز"**.
    
-<img src="https://github.com/AmjadAteq/project/blob/main/1.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="300" height="200" />    
+<img src="https://github.com/AmjadAteq/project/blob/main/1.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="400" height="300" />    
 
 ***
 
