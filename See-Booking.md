@@ -1,8 +1,9 @@
 ## Overview
 If you want to see the hall bookings, you will be able to view the hall name, course and the date.
 
-## Prerequisites
-sign in
+## Requirements  
+* sign in
+
 
 
 ## How to display bookings
