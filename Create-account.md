@@ -20,20 +20,52 @@ Creating an account is the first step the user must take to use (Booking Halls) 
 ***
 
 3. Enter your name in the "الاسم" field.
+
+<img src="https://github.com/AmjadAteq/project/blob/main/3.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3.png" width="500" height="300" />
+
+***
+4. 
+<img src="https://github.com/AmjadAteq/project/blob/main/3%20(2).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3%20(2).png" width="500" height="300" />
+
+***
+
+5. Enter your university email in the "البريد الجامعي" field.
+
+<img src="https://github.com/AmjadAteq/project/blob/main/5.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/5.png" width="500" height="300" />
+
+***
+
+6.. Enter your username in the " اسم المستخدم" field.
+
 <img src="https://github.com/AmjadAteq/project/blob/main/3.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3.png" width="500" height="300" />
 
 ***
 
-2. Enter your university email in the "البريد الجامعي" field.
-3. Enter your username in the " اسم المستخدم" field.
 4. Enter your phone number in the " رقم الهاتف" field.
+<img src="https://github.com/AmjadAteq/project/blob/main/3.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3.png" width="500" height="300" />
+
+***
+
 5. Enter Your department / entity.
+
+<img src="https://github.com/AmjadAteq/project/blob/main/3.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3.png" width="500" height="300" />
+
+***
+
 6. select the option that best describes you: "طالبة" or "موظفة".
-7. Enter your password.   
+
+<img src="https://github.com/AmjadAteq/project/blob/main/3.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3.png" width="500" height="300" />
+
+***
+
+7. Enter your password. 
+
+<img src="https://github.com/AmjadAteq/project/blob/main/3.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3.png" width="500" height="300" />
+
+***
+  
 -Note: When you enter your password, the first character must be a capital.
 Or Note: the first character in the password must be a capital letter.
-
-![image]()
 
 
 ## Result
