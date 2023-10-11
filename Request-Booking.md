@@ -11,48 +11,71 @@ You already have an [account](https://github.com/AmjadAteq/project/wiki/Create-a
 
 <img src="" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
 
+
 ***
 
 2.Choose the hall you want
+
+<img src="https://github.com/AmjadAteq/project/blob/main/13D5122C-80BA-4787-B298-533E75134019.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
 
 ***
 
 3.Write the purpose of the reservation
 
+<img src="" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
+
 ***
 
 4.Choose the date
+
+<img src="" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
 
 ***
 
 5.Write your notes
 
+<img src="" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
+
 ***
 6.Enter your phone number (it must be numbers, not letters, etc.).
+
+<img src="" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
 
 ***
 
 7.Choose the party requesting the reservation
 
+<img src="" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
+
 ***
 
 8.write your name
+
+<img src="" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
 
 ***
 
 9.Upload the letter
 
+<img src="" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
+
 ***
 
 10.Choose the method of transportation, either internal or external
+
+<img src="" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
 
 ***
 
 11.If the choice is external, select the college course
 
+<img src="" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
+
 ***
 
 12.Click send
+
+<img src="" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
 
 ***
 
