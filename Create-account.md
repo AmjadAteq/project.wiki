@@ -55,18 +55,18 @@ Creating an account is the first step the user must take to use (Booking Halls) 
 ***
 9. Enter your username in the " اسم المستخدم" field.
 
-<img src="https://github.com/AmjadAteq/project/blob/main/3.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3.png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/9.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/9.png" width="500" height="300" />
 
 ***
 
 10. Enter your password. 
 
-<img src="https://github.com/AmjadAteq/project/blob/main/3.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3.png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%A8%D8%AF%D9%88%D9%86%20%D8%B9%D9%86%D9%88%D8%A7%D9%86.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%A8%D8%AF%D9%88%D9%86%20%D8%B9%D9%86%D9%88%D8%A7%D9%86.png" width="500" height="300" />
 
-***
-  
 -Note: When you enter your password, the first character must be a capital.
 Or Note: the first character in the password must be a capital letter.
+***
+ 
 
 
 ## Result
