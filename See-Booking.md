@@ -5,14 +5,19 @@ If you want to see the hall bookings, you will be able to view the hall name, co
 * You already have an [account](https://github.com/AmjadAteq/project/wiki/Create-account).
 
 ## How to display bookings
-1. Go to see bookings "الاطلاع على الحجوزات".   
+1. Go to see bookings "الاطلاع على الحجوزات".  
 
-<img src="https://github.com/AmjadAteq/project/blob/main/see1.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/see1.png" width="500" height="300" />    
+
+<img src="https://github.com/AmjadAteq/project/blob/main/see1.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/see1.png" width="500" height="300" />   
+
+*** 
 
 2. Select if you want to see the bookings as a table or by search.    
 
 <img src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20174039.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20174039.png" width="500" height="300" /> 
-***
+
+- [table](#How-to-see-booking-using-table)      
+- [search](#How-to-see-booking-using-search)
 
  
 
@@ -20,6 +25,7 @@ If you want to see the hall bookings, you will be able to view the hall name, co
 1. Choose the table icon   
 
 <img src="https://github.com/AmjadAteq/project/blob/main/seeT1.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/seeT1.pngg" width="500" height="300" /> 
+
 ***
   
  
@@ -33,11 +39,13 @@ The table will be displayed with the hall name, course name, date, and time for 
 
 
 ## How to see booking using search:    
-1. Select the search icon.    
-***
-
+1. Select the search icon.   
+ 
 
 <img src="https://github.com/AmjadAteq/project/blob/main/see1.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/see1.png" width="500" height="300" />     
+
+***
+
       
 2. Write the hall name   
 
