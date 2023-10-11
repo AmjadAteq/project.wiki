@@ -42,7 +42,7 @@ The table will be displayed with the hall name, course name, date, and time for 
 1. Select the search icon.   
  
 
-<img src="https://github.com/AmjadAteq/project/blob/main/see1.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/see1.png" width="500" height="300" />     
+<img src="https://github.com/AmjadAteq/project/blob/main/seeS1.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/seeS1.png" width="500" height="300" />     
 
 ***
 
