@@ -2,8 +2,9 @@
 If you are an employee or manager, you have the right to accept or reject booking requests. This page will help you get the job done.  
 
 ## Requirements   
-- you are an employee or manger.
--         
+- You are an employee or manger.
+- You already have an [account](https://github.com/AmjadAteq/project/wiki/Create-account). 
+
 
 ## How to confirm booking:   
 1. Click on Confirm Reservations **"تأكيد الحجوزات"**.   
