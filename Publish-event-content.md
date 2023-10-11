@@ -7,7 +7,7 @@ When you book a hall for an event you could add advertisements.
 
 ## How to publish content:    
 1. Go to publish content "نشر المحتوى"
-<img src="https://github.com/AmjadAteq/project/blob/main/see1.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/see1.png" width="500" height="300" />    
+<img src="https://github.com/AmjadAteq/project/blob/main/A600773D-F164-43FA-8A49-B032A59ABA27.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/A600773D-F164-43FA-8A49-B032A59ABA27.jpeg" width="500" height="300" />    
 2. choose advertisement  request form 
 3. write the name of your event
 4. select the date of the event
