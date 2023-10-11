@@ -66,7 +66,12 @@ Creating an account is the first step the user must take to use (Booking Halls) 
 -Note: When you enter your password, the first character must be a capital.
 Or Note: the first character in the password must be a capital letter.
 ***
+
+11. Click on "**انشاء**".
  
+<img src="https://github.com/AmjadAteq/project/blob/main/11.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/11.png" width="500" height="300" />
+
+***
 
 
 ## Result
