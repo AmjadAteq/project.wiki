@@ -21,7 +21,7 @@ Or Note: the first character in the password must be a capital letter.
 ![image]()
 
 
-##### Outcome
+##### Result
 - Your account has been created successfully. 
 - If you already have an account, a message will appear (you have already created an account before).
 - If you do not have a university email, a message will appear containing (you cannot creat an account).
