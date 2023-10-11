@@ -1,7 +1,7 @@
 ## Overview   
 When you book a hall for an event you could add advertisements.
 
-## Requirments 
+## Requirements 
 * sign in
 * book a hall
 
