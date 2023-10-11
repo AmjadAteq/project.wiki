@@ -10,9 +10,13 @@ When you book a hall for an event you could add advertisements.
 <img src="https://github.com/AmjadAteq/project/blob/main/A600773D-F164-43FA-8A49-B032A59ABA27.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/A600773D-F164-43FA-8A49-B032A59ABA27.jpeg" width="500" height="300" />    
 2. choose advertisement  request form 
 3. write the name of your event
+<img src="https://github.com/AmjadAteq/project/blob/main/A600773D-F164-43FA-8A49-B032A59ABA27.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/A600773D-F164-43FA-8A49-B032A59ABA27.jpeg" width="500" height="300" /> 
 4. select the date of the event
+<img src="https://github.com/AmjadAteq/project/blob/main/A600773D-F164-43FA-8A49-B032A59ABA27.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/A600773D-F164-43FA-8A49-B032A59ABA27.jpeg" width="500" height="300" /> 
 5. upload your advertisement
+<img src="https://github.com/AmjadAteq/project/blob/main/A600773D-F164-43FA-8A49-B032A59ABA27.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/A600773D-F164-43FA-8A49-B032A59ABA27.jpeg" width="500" height="300" /> 
 6. click send
+<img src="https://github.com/AmjadAteq/project/blob/main/A600773D-F164-43FA-8A49-B032A59ABA27.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/A600773D-F164-43FA-8A49-B032A59ABA27.jpeg" width="500" height="300" /> 
 
 
 
