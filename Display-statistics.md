@@ -1,5 +1,5 @@
 ## overview
-Display statistics to provide the manager with different aspects of the booking hall application including Reservation Statistics, Course Availability, Discussion, etc...
+Display statistics. Provide the manager with different aspects of the booking hall application including Reservation Statistics, Course Availability, Discussion, etc...
 
 ## Requirements
 - You must be a manager.
