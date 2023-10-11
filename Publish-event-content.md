@@ -2,8 +2,8 @@
 When you book a hall for an event you could add advertisements.
 
 ## Requirements 
-* sign in
-* book a hall
+* You already have an account
+* you have booked a hall
 
 ## How to publish content:    
 1. Go to publish content "نشر المحتوى"   
