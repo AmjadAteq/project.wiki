@@ -2,7 +2,7 @@
 If you want to see the hall bookings, you will be able to view the hall name, course and the date.
 
 ## Requirements  
-* sign in
+* You already have an account
 
 
 
