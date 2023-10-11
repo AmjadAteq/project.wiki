@@ -4,15 +4,27 @@ If you want to see the hall bookings, you will be able to view the hall name, co
 ## Requirements  
 * You already have an [account](https://github.com/AmjadAteq/project/wiki/Create-account).
 
-
-
 ## How to display bookings
-1. Go to see bookings "الاطلاع على الحجوزات"   
-2. Select if you want to see the bookings as a table or by search   
+1. Go to see bookings "الاطلاع على الحجوزات".   
+
+<img src="https://github.com/AmjadAteq/project/blob/main/see1.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/see1.png" width="500" height="300" />    
+
+2. Select if you want to see the bookings as a table or by search.    
+
+<img src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20174039.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20174039.png" width="500" height="300" /> 
+***
+
+ 
 
 ## How to see booking using table:    
-1. Choose the table icon  
-2. you will be directed to the table page
+1. Choose the table icon   
+
+<img src="https://github.com/AmjadAteq/project/blob/main/seeT1.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/seeT1.pngg" width="500" height="300" /> 
+***
+  
+ 
+2. you will be directed to the table page.   
+ <img src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20174103.png" data-canonical-src="[https://github.com/AmjadAteq/project/blob/main/seeT1.pngg" width="500](https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20174103.png)" height="300" />   
  
 
 ## Result
@@ -21,9 +33,15 @@ The table will be displayed with the hall name, course name, date, and time for 
 
 
 ## How to see booking using search:    
-1. Select the search icon       
-2. you will be directed to the search page   
-3. Write the hall name and click enter 
+1. Select the search icon.    
+***
+
+
+<img src="https://github.com/AmjadAteq/project/blob/main/see1.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/see1.png" width="500" height="300" />     
+      
+2. Write the hall name   
+
+<img src="https://github.com/AmjadAteq/project/blob/main/seeS2.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/seeS2.png" width="500" height="300" />   
  
 ## Result
 The course name will be displayed with the date and time.   
