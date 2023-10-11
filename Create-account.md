@@ -37,30 +37,29 @@ Creating an account is the first step the user must take to use (Booking Halls) 
 
 6. Enter your phone number in the " رقم الهاتف" field.
 
-<img src="https://github.com/AmjadAteq/project/blob/main/3.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3.png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/7%20(1).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/7%20(1).png" width="500" height="300" />
 
 
 ***
 
-6.. Enter your username in the " اسم المستخدم" field.
-
-<img src="https://github.com/AmjadAteq/project/blob/main/3.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3.png" width="500" height="300" />
-
-***
-
-5. Enter Your department / entity.
+7. Enter Your department / entity in the " القسم / الجهة " field.
 
 <img src="https://github.com/AmjadAteq/project/blob/main/3.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3.png" width="500" height="300" />
 
 ***
 
-6. select the option that best describes you: "طالبة" or "موظفة".
+8. select the option that best describes you: "طالبة" or "موظفة".
+
+<img src="https://github.com/AmjadAteq/project/blob/main/3.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3.png" width="500" height="300" />
+
+***
+9. Enter your username in the " اسم المستخدم" field.
 
 <img src="https://github.com/AmjadAteq/project/blob/main/3.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3.png" width="500" height="300" />
 
 ***
 
-7. Enter your password. 
+10. Enter your password. 
 
 <img src="https://github.com/AmjadAteq/project/blob/main/3.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3.png" width="500" height="300" />
 
