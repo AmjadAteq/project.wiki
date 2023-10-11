@@ -9,7 +9,7 @@ You already have an [account](https://github.com/AmjadAteq/project/wiki/Create-a
 ## How to Request Booking:
 1. Go to Reservation request (طلب الحجز )
 
-<img src="" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/846A7187-3DBA-45D1-8C50-26BE71278570.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
 
 
 ***
@@ -22,61 +22,60 @@ You already have an [account](https://github.com/AmjadAteq/project/wiki/Create-a
 
 3.Write the purpose of the reservation
 
-<img src="" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/F54445D4-C5F1-43C6-8031-06EBFE452CEE.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
 
 ***
 
 4.Choose the date
 
-<img src="" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/D4423A06-DA8A-460B-8869-099A5C5B3BAE.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
 
 ***
 
 5.Write your notes
 
-<img src="https://github.com/AmjadAteq/project/blob/main/29EAE9CD-8D31-4E3F-AD0D-A3DA81F003F6.jpeg
-" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/29EAE9CD-8D31-4E3F-AD0D-A3DA81F003F6.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
 
 ***
 6.Enter your phone number (it must be numbers, not letters, etc.).
 
-<img src="" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/7D597D72-B0D3-46F8-969C-51BFE5AC1110.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
 
 ***
 
 7.Choose the party requesting the reservation
 
-<img src="" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/6400C339-2919-4FA1-B0B4-5FACB4B732AF.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
 
 ***
 
 8.write your name
 
-<img src="" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/96464467-964B-4B4D-B0CD-EE4793EB2511.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
 
 ***
 
 9.Upload the letter
 
-<img src="" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/C072BAAE-BD47-47F9-BDFC-0C0676F9737A.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
 
 ***
 
 10.Choose the method of transportation, either internal or external
 
-<img src="" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/E122D1EB-CCAF-4CCA-8A1C-A59825FF423D.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
 
 ***
 
 11.If the choice is external, select the college course
 
-<img src="" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/DD07AFE9-40C6-4ACE-B64F-C5989CB08DA2.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
 
 ***
 
 12.Click send
 
-<img src="" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/3C4C3C48-E345-441B-90CD-5648A188A716.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
 
 ***
 
