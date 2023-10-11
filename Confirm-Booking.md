@@ -5,11 +5,23 @@ If you are an employee or manager, you have the right to accept or reject bookin
 - you are an employee or manger.
 -         
 
-## How to cancel booking:   
-1. Click on Confirm Reservations **"تأكيد الحجوزات"**.
-2. 
+## How to confirm booking:   
+1. Click on Confirm Reservations **"تأكيد الحجوزات"**.   
+   
+<img src="https://github.com/AmjadAteq/project/blob/main/confirm.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/confirm.png" width="500" height="300" />   
 
- 
+***
+
+2. Choose order status:
+    - if you want to **accept** the request, click on the **green** circle.  
+    - if you want to **reject** the request, click on the **red** circle.   
+<img src="https://github.com/AmjadAteq/project/blob/main/confirm2.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/confirm2.png" width="500" height="400" />   
+
+
 ## Result     
-  
+  if you accept it:         
+    - The booking will be added to the booking table.         
+    - A massage will be sent to the user the booking accepted.        
+
+  if you reject it, a massage will be sent to the user the booking not accepted with reasons.     
 ## Example      
