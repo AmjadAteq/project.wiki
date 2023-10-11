@@ -34,7 +34,8 @@ You already have an [account](https://github.com/AmjadAteq/project/wiki/Create-a
 
 5.Write your notes
 
-<img src="" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/29EAE9CD-8D31-4E3F-AD0D-A3DA81F003F6.jpeg
+" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
 
 ***
 6.Enter your phone number (it must be numbers, not letters, etc.).
