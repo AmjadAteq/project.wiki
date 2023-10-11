@@ -14,18 +14,18 @@ If you have some troubles before the event date, you can cancel the booking. Thi
 
 
 2. Choose the name of your event.   
-<img src="https://github.com/AmjadAteq/project/blob/main/cancel%20(1).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/cancel%20(1).png" width="600" height="400" />  
+<img src="https://github.com/AmjadAteq/project/blob/main/cancel%20(1).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/cancel%20(1).png" width="500" height="300" />  
 
 ***
  
 3. You may enter the reason of the delete.
-<img src="https://github.com/AmjadAteq/project/blob/main/cancel%20(2).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/cancel%20(2).png" width="600" height="400" />    
+<img src="https://github.com/AmjadAteq/project/blob/main/cancel%20(2).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/cancel%20(2).png" width="500" height="300" />    
 
 ***
  
         
 4. Press the submit button **"ارسال"**.     
-<img src="https://github.com/AmjadAteq/project/blob/main/cancel%20(3).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/cancel%20(3).png" width="600" height="400" />    
+<img src="https://github.com/AmjadAteq/project/blob/main/cancel%20(3).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/cancel%20(3).png" width="500" height="300" />    
 
 
  
@@ -33,4 +33,4 @@ If you have some troubles before the event date, you can cancel the booking. Thi
 If there is a reservation, it will be cancelled.  
   
 # Example      
-<img src="https://github.com/AmjadAteq/project/blob/main/cancel.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/cancel.png" width="600" height="400" />
+<img src="https://github.com/AmjadAteq/project/blob/main/cancel.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/cancel.png" width="500" height="300" />
