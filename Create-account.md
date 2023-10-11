@@ -13,7 +13,17 @@ Creating an account is the first step the user must take to use (Booking Halls) 
 
 ***
 
-1. Enter your name in the "الاسم" field.
+2. select the option that best describes you:
+
+<img src="https://github.com/AmjadAteq/project/blob/main/2.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/2.png" width="500" height="300" />
+
+***
+
+3. Enter your name in the "الاسم" field.
+<img src="https://github.com/AmjadAteq/project/blob/main/3.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3.png" width="500" height="300" />
+
+***
+
 2. Enter your university email in the "البريد الجامعي" field.
 3. Enter your username in the " اسم المستخدم" field.
 4. Enter your phone number in the " رقم الهاتف" field.
