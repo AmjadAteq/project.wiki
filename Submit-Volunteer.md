@@ -5,8 +5,6 @@ Submit Volunteer allows the user to become a volunteer.
 - You must be part of the university.
 
 ## How to Submit Volunteer ( how to be a volunteer ):
-
-## Steps:
 1. Click on "**تقديم متطوع**".
 
 <img src="https://github.com/AmjadAteq/project/blob/main/3%20(2).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3%20(2).png" width="500" height="300" />
