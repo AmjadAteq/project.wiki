@@ -29,7 +29,7 @@
 
 
 ## Result  
-you files will be uploaded
+your files will be uploaded
 
 ## Additional request  
 1. Choose additional requests   
@@ -58,4 +58,4 @@ you files will be uploaded
 Your request will be sent and reviewed
 
 ## Example 
-
+<img src="https://github.com/AmjadAteq/project/blob/main/addition.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/addition.png" width="500" height="300" />
