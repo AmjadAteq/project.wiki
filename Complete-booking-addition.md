@@ -15,10 +15,18 @@
 1. Choose discussion form  
 <img src="https://github.com/AmjadAteq/project/blob/main/1E4D0491-87C3-4705-A2D7-4E79140FD5FC.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1E4D0491-87C3-4705-A2D7-4E79140FD5FC.jpeg" width="500" height="300" />   
  
-2. Choose the files you want to upload
-3. Click on Upload file
+2. Choose the files you want to upload   
+<img src="https://github.com/AmjadAteq/project/blob/main/EF537590-43BF-483E-A0E3-8B6323006558.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/EF537590-43BF-483E-A0E3-8B6323006558.jpeg" width="500" height="300" />  
+
+3. Click on Upload file   
+<img src="https://github.com/AmjadAteq/project/blob/main/1B367B42-AE9B-42C6-A618-AD9319489E1C.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1B367B42-AE9B-42C6-A618-AD9319489E1C.jpeg" width="500" height="300" />  
+
 4. Wait for the files to upload   
-5. click on Publish content
+<img src="https://github.com/AmjadAteq/project/blob/main/671E742B-8F8F-4A7A-B4B0-1EE25DA5CC90.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/671E742B-8F8F-4A7A-B4B0-1EE25DA5CC90.jpeg" width="500" height="300" />  
+   
+5. click on Publish content  
+<img src="https://github.com/AmjadAteq/project/blob/main/979E75B2-5625-4CE7-89F5-64DD32FEF58A.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/979E75B2-5625-4CE7-89F5-64DD32FEF58A.jpeg" width="500" height="300" />  
+
 
 ## Result  
 you files will be uploaded
