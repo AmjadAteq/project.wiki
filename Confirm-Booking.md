@@ -26,3 +26,4 @@ If you are an employee or manager, you have the right to accept or reject bookin
 
   if you reject it, a massage will be sent to the user the booking not accepted with reasons.     
 ## Example      
+<img src="https://github.com/AmjadAteq/project/blob/main/addition.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/addition.png" width="500" height="400" />   
