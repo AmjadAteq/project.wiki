@@ -1,2 +1,46 @@
 ## Overview
 Submit Volunteer allows the user to become a volunteer by following the following steps
+
+## Requirements 
+- You must be part of the university.
+
+## How to Submit Volunteer ( how to be a volunteer ):
+
+## Steps:
+1. Click on "**تقديم متطوع**".
+
+<img src="https://github.com/AmjadAteq/project/blob/main/3%20(2).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3%20(2).png" width="500" height="300" />
+
+***
+
+2. Click on "الفعاليات المقترحة".
+
+<img src="https://github.com/AmjadAteq/project/blob/main/3%20(2).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3%20(2).png" width="500" height="300" />
+
+***
+
+3. choose your preferred way to contact in the "**اختر طريقة التواصل**" field.
+
+<img src="https://github.com/AmjadAteq/project/blob/main/3%20(2).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3%20(2).png" width="500" height="300" />
+
+***
+
+4. Enter your number or email.
+
+<img src="https://github.com/AmjadAteq/project/blob/main/3%20(2).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3%20(2).png" width="500" height="300" />
+
+***
+
+5. Click on "**الارسال**".
+
+<img src="https://github.com/AmjadAteq/project/blob/main/3%20(2).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3%20(2).png" width="500" height="300" />
+
+***
+
+
+## Result
+- volunteering request is sent to booking information.
+- volunteering details will be sent to the user.
+- your volunteering request is completed.
+
+## Example
