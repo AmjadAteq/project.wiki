@@ -35,11 +35,21 @@ you files will be uploaded
 1. Choose additional requests   
 <img src="https://github.com/AmjadAteq/project/blob/main/A54DEA82-40FA-4F7A-9037-5C8922D67460.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/A54DEA82-40FA-4F7A-9037-5C8922D67460.jpeg" width="500" height="300" />   
   
-2. Write the name of the event  
+2. Write the name of the event   
+<img src="https://github.com/AmjadAteq/project/blob/main/8B27E7E3-EDEC-4628-90A9-FC4822EA3100.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/8B27E7E3-EDEC-4628-90A9-FC4822EA3100.jpeg" width="500" height="300" />  
+  
 3. Choose the date of the event  
-4. Write the time of the event  
-5. Write the name of the hall  
-6. Fill in the description of the request with want you need  
+<img src="https://github.com/AmjadAteq/project/blob/main/599E6D55-0E4D-45F8-A726-B47EB493217F.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/599E6D55-0E4D-45F8-A726-B47EB493217F.jpeg" width="500" height="300" />   
+  
+4. Write the time of the event   
+<img src="https://github.com/AmjadAteq/project/blob/main/C63F3CCE-41A3-4FDC-9BB0-F2C698B24628.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/C63F3CCE-41A3-4FDC-9BB0-F2C698B24628.jpeg" width="500" height="300" />  
+  
+5. Write the name of the hall   
+<img src="https://github.com/AmjadAteq/project/blob/main/C94CCF1A-DDBB-4285-9696-08BD425DFAE7.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/C94CCF1A-DDBB-4285-9696-08BD425DFAE7.jpeg" width="500" height="300" />  
+  
+6. Fill in the description of the request with want you need   
+<img src="https://github.com/AmjadAteq/project/blob/main/A54DEA82-40FA-4F7A-9037-5C8922D67460.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/A54DEA82-40FA-4F7A-9037-5C8922D67460.jpeg" width="500" height="300" />   
+  
 7. Click send  
 
 
