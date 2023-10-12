@@ -5,11 +5,16 @@
 * You already have an [account](https://github.com/AmjadAteq/project/wiki/Create-account).
 * you have [booked](https://github.com/AmjadAteq/project/wiki/Request-Boo).
 ## How to complete booking additions  
-1. Go to Request additions to your booking "طلب اضافات للحجز"
-2. Choose if you want to fill in discussion form or want additional requests
+1. Go to Request additions to your booking "طلب اضافات للحجز"  
+<img src="https://github.com/AmjadAteq/project/blob/main/5B53C4DD-A94C-49B3-A004-5EA76E9922A0.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/5B53C4DD-A94C-49B3-A004-5EA76E9922A0.jpeg" width="500" height="300" />  
+
+2. Choose if you want to fill in discussion form or want additional requests   
+<img src="https://github.com/AmjadAteq/project/blob/main/9D163F06-C68D-4FB8-82E0-5121DCE2F7A4.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/9D163F06-C68D-4FB8-82E0-5121DCE2F7A4.jpeg" width="500" height="300" />   
 
 ## Discussion form  
 1. Choose discussion form  
+<img src="https://github.com/AmjadAteq/project/blob/main/1E4D0491-87C3-4705-A2D7-4E79140FD5FC.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1E4D0491-87C3-4705-A2D7-4E79140FD5FC.jpeg" width="500" height="300" />   
+ 
 2. Choose the files you want to upload
 3. Click on Upload file
 4. Wait for the files to upload   
@@ -19,7 +24,9 @@
 you files will be uploaded
 
 ## Additional request  
-1. Choose additional requests  
+1. Choose additional requests   
+<img src="https://github.com/AmjadAteq/project/blob/main/A54DEA82-40FA-4F7A-9037-5C8922D67460.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/A54DEA82-40FA-4F7A-9037-5C8922D67460.jpeg" width="500" height="300" />   
+  
 2. Write the name of the event  
 3. Choose the date of the event  
 4. Write the time of the event  
