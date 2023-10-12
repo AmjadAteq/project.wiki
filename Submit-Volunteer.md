@@ -1,5 +1,5 @@
 ## Overview
-Submit Volunteer allows the user to become a volunteer by following the following steps
+Submit Volunteer allows the user to become a volunteer.
 
 ## Requirements 
 - You must be part of the university.
