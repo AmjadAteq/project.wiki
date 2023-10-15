@@ -1,6 +1,5 @@
 # Overview
-Booking UQU halls is a website that helps students and UQU staff when wanting to book a hall.
-
+System that allows for user booking of event halls at Umm Al-Qura University.
 
 ## **Student**
 - [create account](https://github.com/AmjadAteq/project/wiki/Create-account)
