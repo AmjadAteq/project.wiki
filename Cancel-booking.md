@@ -1,5 +1,40 @@
+<details>
+<summary>student</summary>   
 
-[![](https://github.com/AmjadAteq/project/blob/main/back2.jpg)](https://github.com/AmjadAteq/project/wiki/Halls-Booking)    
+
+- [create account](https://github.com/AmjadAteq/project/wiki/Create-account)
+- [submit volunteers](https://github.com/AmjadAteq/project/wiki/Submit-Volunteer)
+- [publish event content](https://github.com/AmjadAteq/project/wiki/Publish-event-content)
+- [evaluate hall](https://github.com/AmjadAteq/project/wiki/Evaluate-hall)
+
+</details>  
+<details>
+<summary>manger</summary>  
+
+- [create account](https://github.com/AmjadAteq/project/wiki/Create-account)
+- [see booking](https://github.com/AmjadAteq/project/wiki/See-Booking)
+- [display statistics](https://github.com/AmjadAteq/project/wiki/Display-statistics)
+- [publish event content](https://github.com/AmjadAteq/project/wiki/Publish-event-content)
+- [request booking](https://github.com/AmjadAteq/project/wiki/Request-Booking) 
+- [cancel booking](https://github.com/AmjadAteq/project/wiki/Cancel-booking) 
+- [complete booking addition](https://github.com/AmjadAteq/project/wiki/Complete-booking-addition)
+- [confirm booking](https://github.com/AmjadAteq/project/wiki/Confirm-Booking) 
+</details><details>
+<summary>employee</summary> 
+
+- [create account](https://github.com/AmjadAteq/project/wiki/Create-account)
+- [see booking](https://github.com/AmjadAteq/project/wiki/See-Booking) 
+- [publish event content](https://github.com/AmjadAteq/project/wiki/Publish-event-content)
+- [request booking](https://github.com/AmjadAteq/project/wiki/Request-Booking)
+- [cancel booking](https://github.com/AmjadAteq/project/wiki/Cancel-booking) 
+- [complete booking addition](https://github.com/AmjadAteq/project/wiki/Complete-booking-addition)
+- [confirm booking](https://github.com/AmjadAteq/project/wiki/Confirm-Booking)
+- [evaluate hall](https://github.com/AmjadAteq/project/wiki/Evaluate-hall)
+ </details><details>
+<summary>volunteer</summary> 
+
+- [submit volunteer](https://github.com/AmjadAteq/project/wiki/Submit-Volunteer)
+</details>
 
 ***
 
