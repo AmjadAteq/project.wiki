@@ -3,7 +3,7 @@
 
 You attended a course and want to evaluate it to increase the level of the instrument in terms of air conditioning or cleanliness, etc.
 
-## prerequisites 
+## Requirements 
 * You must have an [account](https://github.com/AmjadAteq/project/wiki/Create-account).   
 * You must attend the entire course.
 
