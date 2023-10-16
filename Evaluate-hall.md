@@ -4,8 +4,8 @@
 You attended a course and want to evaluate it to increase the level of the instrument in terms of air conditioning or cleanliness, etc.
 
 ## prerequisites 
-
-You must attend the entire course.
+* You must have an [account](https://github.com/AmjadAteq/project/wiki/Create-account).   
+* You must attend the entire course.
 
 ## How to Evaluate hall:
 1. Go to Hall evaluation (تقييم القاعات)
