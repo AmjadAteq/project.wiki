@@ -58,9 +58,7 @@ When you book a hall for an event you could add advertisements.
 If the booking date is confirmed the advertising will be added otherwise it will be rejected.
 ## Example   
 
-<img src="(https://github.com/AmjadAteq/project/blob/main/9AFC6397-B83B-4BBC-99E7-7AC43066AE7E.jpeg)" data-canonical
-src="(https://github.com/AmjadAteq/project/blob/main/9AFC6397-B83B-4BBC-99E7-7AC43066AE7E.jpeg)" width="500" height="300" />
-
-
+<img src="https://github.com/AmjadAteq/project/blob/main/9AFC6397-B83B-4BBC-99E7-7AC43066AE7E.jpeg" data-canonical
+src="https://github.com/AmjadAteq/project/blob/main/9AFC6397-B83B-4BBC-99E7-7AC43066AE7E.jpeg" width="500" height="300" />
 
 
