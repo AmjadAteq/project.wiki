@@ -4,7 +4,7 @@ Creating account is the first step the user must take to use (Booking Halls) app
 
 ## Prerequisites 
 - You must be part of the university.
-- you must do not have an account in (booking hall) application.
+- you must not have an account in (Halls booking) application.
 
 ## How to create a new account:
 1.Click on "**نوع المستخدم**". 
