@@ -76,8 +76,8 @@ Creating account is the first step the user must take to use (Booking Halls) app
 ## Result
 - Your account has been created successfully.   
 - **Can not create an account**:  
- a. If you are not From the university, a message will appear (you cannot create an account ).      
- b. if you enter an account that is already signed in, a message will appear containing (you have already created an account before).  
+ - If you are not From the university, a message will appear (you cannot create an account ).      
+ - if you enter an account that is already signed in, a message will appear containing (you have already created an account before).  
 
 
 ## Example
