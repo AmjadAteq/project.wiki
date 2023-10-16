@@ -1,11 +1,8 @@
 ## Overview
 
+[Details AfterEd.drawio.pdf](https://github.com/AmjadAteq/project/files/12920836/Details.AfterEd.drawio.pdf)
 
  
 
 
-[Click.drawio (4).pdf](https://github.com/AmjadAteq/project/files/12919136/Click.drawio.4.pdf)
-
-
-
-![details](https://github.com/AmjadAteq/project/assets/143488634/8c2d9993-ae5e-4b88-accf-0ae0dece86cf)
+![detailsAfterEdeting](https://github.com/AmjadAteq/project/assets/143488634/68132d50-380d-4cf4-9d06-dd8f8c79373c)
