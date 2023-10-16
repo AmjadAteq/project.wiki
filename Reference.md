@@ -4,7 +4,7 @@
  
 
 [Click.drawio.pdf] (Files/Theses/Click.drawio.pdf)
-[Click.drawio](files/Click.drawio.pdf "Click.drawio PDF")
 
 
-[Click.drawio (1).pdf](https://github.com/AmjadAteq/project/files/12918989/Click.drawio.1.pdf)
+
+[Click.drawio .pdf](https://github.com/AmjadAteq/project/files/12918989/Click.drawio.pdf)
