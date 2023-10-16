@@ -4,7 +4,8 @@ If you want to see the hall bookings, you will be able to view the hall name, co
 ## Requirements  
  * You must have an [account](https://github.com/AmjadAteq/project/wiki/Create-account).
 
-## How to display bookings
+## How to display bookings:  
+
 1. Go to see bookings "الاطلاع على الحجوزات".  
 
 
