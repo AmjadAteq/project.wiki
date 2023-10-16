@@ -2,7 +2,7 @@
 If you are an employee or manager, you have the right to accept or reject booking requests. This page will help you get the job done.  
 
 ## Requirements   
-- You must be employee or manger.
+- You must be an employee or manger.
 - You must have an [account](https://github.com/AmjadAteq/project/wiki/Create-account). 
 
 
