@@ -8,31 +8,7 @@
 
 1. Go to Request additions to your booking "طلب اضافات للحجز"  
 <img src="https://github.com/AmjadAteq/project/blob/main/5B53C4DD-A94C-49B3-A004-5EA76E9922A0.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/5B53C4DD-A94C-49B3-A004-5EA76E9922A0.jpeg" width="500" height="300" />  
-
-2. Choose if you want to fill in discussion form or want additional requests   
-<img src="https://github.com/AmjadAteq/project/blob/main/9D163F06-C68D-4FB8-82E0-5121DCE2F7A4.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/9D163F06-C68D-4FB8-82E0-5121DCE2F7A4.jpeg" width="500" height="300" />   
-
-## Discussion form  
-1. Choose discussion form  
-<img src="https://github.com/AmjadAteq/project/blob/main/1E4D0491-87C3-4705-A2D7-4E79140FD5FC.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1E4D0491-87C3-4705-A2D7-4E79140FD5FC.jpeg" width="500" height="300" />   
- 
-2. Choose the files you want to upload   
-<img src="https://github.com/AmjadAteq/project/blob/main/EF537590-43BF-483E-A0E3-8B6323006558.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/EF537590-43BF-483E-A0E3-8B6323006558.jpeg" width="500" height="300" />  
-
-3. Click on Upload file   
-<img src="https://github.com/AmjadAteq/project/blob/main/1B367B42-AE9B-42C6-A618-AD9319489E1C.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1B367B42-AE9B-42C6-A618-AD9319489E1C.jpeg" width="500" height="300" />  
-
-4. Wait for the files to upload   
-<img src="https://github.com/AmjadAteq/project/blob/main/671E742B-8F8F-4A7A-B4B0-1EE25DA5CC90.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/671E742B-8F8F-4A7A-B4B0-1EE25DA5CC90.jpeg" width="500" height="300" />  
-   
-5. click on Publish content  
-<img src="https://github.com/AmjadAteq/project/blob/main/979E75B2-5625-4CE7-89F5-64DD32FEF58A.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/979E75B2-5625-4CE7-89F5-64DD32FEF58A.jpeg" width="500" height="300" />  
-
-
-## Result  
-your files will be uploaded
-
-## Additional request  
+  
 1. Choose additional requests   
 <img src="https://github.com/AmjadAteq/project/blob/main/A54DEA82-40FA-4F7A-9037-5C8922D67460.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/A54DEA82-40FA-4F7A-9037-5C8922D67460.jpeg" width="500" height="300" />   
   
