@@ -4,6 +4,7 @@
  
 
 
+![detail](https://github.com/AmjadAteq/project/assets/143488634/89bb206f-1c4a-44a0-b497-5675d1b3995d)
 
 
 
