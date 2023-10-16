@@ -4,7 +4,7 @@ Should you wish to make a reservation for a hall, we kindly request that you fol
 
 ## Requirements 
 
-You already have an [account](https://github.com/AmjadAteq/project/wiki/Create-account).
+You must have an [account](https://github.com/AmjadAteq/project/wiki/Create-account).
 
 ## How to Request Booking:
 1. Go to Reservation request (طلب الحجز )
