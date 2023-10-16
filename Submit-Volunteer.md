@@ -2,7 +2,8 @@
 Submit Volunteer allows the user to become a volunteer.
 
 ## Requirements 
-- You must be part of the university.
+- You must be part of the university.  
+* You must have an [account](https://github.com/AmjadAteq/project/wiki/Create-account).
 
 ## How to Submit Volunteer ( how to be a volunteer )or how to volunteer :
 1. Click on "**تقديم متطوع**".
