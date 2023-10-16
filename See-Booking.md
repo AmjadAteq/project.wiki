@@ -13,12 +13,11 @@ If you want to see the hall bookings, you will be able to view the hall name, co
 
 *** 
 
-2. Select if you want to see the bookings as a table or by search.    
+2. Select if you want to see the bookings as a [table](#How-to-see-booking-using-table) or by [search](#How-to-see-booking-using-search)
+    
 
 <img src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20174039.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20174039.png" width="500" height="300" /> 
 
-- [table](#How-to-see-booking-using-table)      
-- [search](#How-to-see-booking-using-search)
 
  
 
