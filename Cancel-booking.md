@@ -72,4 +72,7 @@ If you have some troubles before the event date, you can cancel the booking. Thi
 If there is a reservation, it will be cancelled.  
   
 ## Example      
-<img src="https://github.com/AmjadAteq/project/blob/main/cancel.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/cancel.png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/cancel.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/cancel.png" width="500" height="300" />   
+
+***   
+[contact us]()
