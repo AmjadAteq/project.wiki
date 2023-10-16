@@ -21,9 +21,9 @@ If you are an employee or manager, you have the right to accept or reject bookin
 
 ## Result     
   if you accept it:         
-    - The booking will be added to the booking table.         
-    - A massage will be sent to the user the booking accepted.        
+- The booking will be added to the booking table.         
+- A massage will be sent to the user the booking accepted.        
 
-  if you reject it, a massage will be sent to the user the booking not accepted with reasons.     
+if you reject it, a massage will be sent to the user the booking not accepted with reasons.     
 ## Example      
 <img src="https://github.com/AmjadAteq/project/blob/main/confirm%20ex.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/confirm%20ex.png" width="500" height="400" />   
