@@ -7,8 +7,8 @@
 ## Overview
 If you have some troubles before the event date, you can cancel the booking. This will help you to cancel the booking so easily.
 ## Requirements
-- You already have an [account](https://github.com/AmjadAteq/project/wiki/Create-account). 
-- You have [booked](https://github.com/AmjadAteq/project/wiki/Request-Booking) a hall.
+- You must have an [account](https://github.com/AmjadAteq/project/wiki/Create-account). 
+- You must have [booked](https://github.com/AmjadAteq/project/wiki/Request-Booking) a hall.
 ## How to cancel booking:   
 1. Go to Request deleting reservation **"طلب حذف حجز"**.
    
