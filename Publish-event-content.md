@@ -3,7 +3,7 @@ When you book a hall for an event you could add advertisements.
 
 ## Requirements 
 * You must have an [account](https://github.com/AmjadAteq/project/wiki/Create-account).
-* you must have [booked](https://github.com/AmjadAteq/project/wiki/Request-Booking) a hall.
+* You must have [booked](https://github.com/AmjadAteq/project/wiki/Request-Booking) a hall.
 
 ## How to publish content:    
 1. Go to publish content "نشر المحتوى"  
