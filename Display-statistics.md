@@ -3,7 +3,7 @@ Display statistics. Provide the manager with different aspects of the booking ha
 
 ## Requirements
 - You must be a manager.
-- You must already have an [account](https://github.com/AmjadAteq/project/wiki/Create-account).
+- You must have an [account](https://github.com/AmjadAteq/project/wiki/Create-account).
 
 ## How to Display statistics:  
 
