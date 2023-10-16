@@ -2,7 +2,7 @@
 If you want to see the hall bookings, you will be able to view the hall name, course and the date.
 
 ## Requirements  
-* You already have an [account](https://github.com/AmjadAteq/project/wiki/Create-account).
+ You must have an [account](https://github.com/AmjadAteq/project/wiki/Create-account).
 
 ## How to display bookings
 1. Go to see bookings "الاطلاع على الحجوزات".  
