@@ -38,5 +38,5 @@ If there is a reservation, it will be cancelled.
 <img src="https://github.com/AmjadAteq/project/blob/main/cancel.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/cancel.png" width="500" height="300" />   
 
 ***   
-[contact us](s444006205@st.uqu.edu.sa)  |  [about us]()     
+[contact us](mailto:Ran.bokhari21@gmail.com)  |  [about us]()     
     <img  align="right" src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20135048.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20135048.png" width="60" height="60" />
