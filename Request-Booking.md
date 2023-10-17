@@ -73,7 +73,7 @@ Should you wish to make a reservation for a hall, we kindly request that you fol
 
 ***
 
-12.Click send
+12. Press the submit button "ارسال".
 
 <img src="https://github.com/AmjadAteq/project/blob/main/3C4C3C48-E345-441B-90CD-5648A188A716.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
 
