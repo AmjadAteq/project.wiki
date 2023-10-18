@@ -42,7 +42,7 @@ Below you will find answers to the most asked questions on Halls Booking.
   **A** \ Yes, go to Cancel booking for more information.  
 
 ***  
-**Q** \ Can I ask for additional things when i book a hall?   
+**Q** \ Can I ask for additional things when I book a hall?   
   **A** \ Yes, go to Complete Booking Addition for more information.  
 
 ***  
