@@ -30,6 +30,8 @@ If you have some troubles before the event date, you can cancel the booking. Thi
 <img src="https://github.com/AmjadAteq/project/blob/main/cancel%20(3).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/cancel%20(3).png" width="500" height="300" />    
 
 
+***
+
 <img src="https://github.com/AmjadAteq/project/blob/main/RaneemSmartArt12.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/RaneemSmartArt12.png" width="500" height="300" /> 
  
 
