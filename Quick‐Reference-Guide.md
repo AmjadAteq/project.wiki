@@ -12,7 +12,7 @@ of the umm Al Qura University and let for user request additions for event hall.
 
 ***
 
-## How it Works?
+## How it Works(Background)?
 
 1. All members from within the university can only register on the website using their university email and some personal information.
 
