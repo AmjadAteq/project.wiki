@@ -7,9 +7,10 @@ of the umm Al Qura University and let for user request additions for event hall.
 
 ***
 
-<img src="https://github.com/AmjadAteq/project/blob/main/Beige%20Red%20Illustrated%20Ocean%20Swimming%20Rules%20Infographic%20(2).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/Beige%20Red%20Illustrated%20Ocean%20Swimming%20Rules%20Infographic%20(2).png" width="600" height="1500" /> <img src="https://github.com/AmjadAteq/project/blob/main/Beige%20Red%20Illustrated%20Ocean%20Swimming%20Rules%20Infographic%20(2).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/Beige%20Red%20Illustrated%20Ocean%20Swimming%20Rules%20Infographic%20(2).png" width="600" height="1500" /> 
+[Details AfterEditing.drawio.pdf](https://github.com/AmjadAteq/project/files/12920859/Details.AfterEditing.drawio.pdf)
+![DetailsAfterEditing](https://github.com/AmjadAteq/project/assets/143488634/7013c35f-65b1-43ae-a90d-6300d0098f1e)
 
-
+***
 
 ## How it Works?
 
@@ -47,6 +48,5 @@ of the umm Al Qura University and let for user request additions for event hall.
 
 
 ***
- 
-[Details AfterEditing.drawio.pdf](https://github.com/AmjadAteq/project/files/12920859/Details.AfterEditing.drawio.pdf)
-![DetailsAfterEditing](https://github.com/AmjadAteq/project/assets/143488634/7013c35f-65b1-43ae-a90d-6300d0098f1e)
+
+<img src="https://github.com/AmjadAteq/project/blob/main/Beige%20Red%20Illustrated%20Ocean%20Swimming%20Rules%20Infographic%20(2).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/Beige%20Red%20Illustrated%20Ocean%20Swimming%20Rules%20Infographic%20(2).png" width="600" height="1500" /> <img src="https://github.com/AmjadAteq/project/blob/main/%D8%B1%D9%86%D9%8A%D9%8A%D9%85.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/%D8%B1%D9%86%D9%8A%D9%8A%D9%85.png" width="600" height="1000" /> 
