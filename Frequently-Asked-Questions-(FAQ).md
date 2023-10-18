@@ -7,42 +7,42 @@ Below you will find answers to the most asked questions on Halls Booking.
   **A** \ It is a website that allows UQU users to book a hall...
 
 ***
-**Q** \ How do i create an account in halls booking?   
+**Q** \ How do I create an account in halls booking?   
   **A** \ To create an account click here.
 
 *** 
-**Q** \ Do i have to create an account to book a hall?   
+**Q** \ Do I have to create an account to book a hall?   
   **A** \ Yes, you must have an account to be able to book a hall.  
 
 ***
   
  
-**Q** \ Do i have to be part of the university to book a hall?   
+**Q** \ Do I have to be part of the university to book a hall?   
   **A** \ Yes.
 
 ***
 
-**Q** \ Why can i not create an account?   
+**Q** \ Why can I not create an account?   
   **A** \ You must be part of Umm Al-Qura university , if you are not then you can not create an account.  
 
 *** 
-**Q** \  How can i see the bookings?   
+**Q** \  How can I see the bookings?   
  **A** \ You can display the bookings as a table or by search.
 
 ***  
-**Q** \ how can i book a hall ?   
+**Q** \ how can I book a hall ?   
   **A** \ To see the steps of booking a hall click here.  
 
 ***   
-**Q** \ How will i know if my booking is confirmed?   
+**Q** \ How will I know if my booking is confirmed?   
   **A** \ A massage will be sent to the you that the booking is accepted.  
 
 ***  
-**Q** \ Can i cancel a booking?   
+**Q** \ Can I cancel a booking?   
   **A** \ Yes, go to Cancel booking for more information.  
 
 ***  
-**Q** \ Can i ask for additional things when i book a hall?   
+**Q** \ Can I ask for additional things when i book a hall?   
   **A** \ Yes, go to Complete Booking Addition for more information.  
 
 ***  
@@ -50,11 +50,11 @@ Below you will find answers to the most asked questions on Halls Booking.
   **A** \ If your adveritesment was rejected that means your booking was not confirmed.  
 
 ***   
-**Q** \ Can i evaluate a hall after an event?   
+**Q** \ Can I evaluate a hall after an event?   
   **A** \ Yes, you can evaluate the hall after attending the course.   
 
 ***  
-**Q** \ Do i have to be part of the university to volunteer for an event?   
+**Q** \ Do I have to be part of the university to volunteer for an event?   
   **A** \ Yes.
   
   
