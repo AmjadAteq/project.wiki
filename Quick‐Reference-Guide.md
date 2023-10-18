@@ -2,7 +2,47 @@
 System that allows for user booking of event halls at Umm AlQura University , appears advertisements and evaluate the halls 
 of the umm Al Qura University and let for user request additions for event hall.
 
-## or Halls booking is an application, we have various tasks, including creating an account, reserving a hall, confirming the hall reservation, viewing statistics for hall reservations, posting course advertisements, evaluating halls after attendance, deleting reservations, and a checkout process.
+- or Halls booking is an application, we have various tasks, including creating an account, reserving a hall, confirming the hall reservation, viewing statistics for hall reservations, posting course advertisements, evaluating halls after attendance, deleting reservations, and a checkout process.
 
+
+***
+
+## How it Works?
+
+1. All members from within the university can only register on the website using their university email and some personal information.
+
+2. to book a hall:   
+  * You can see the available reservations and choose from them.  
+  * The hall reservation request form can be filled out by adding the information that suits your requirements.
+
+3. The requested reservation request will be approved by the administrator.
+
+4. After filling out the hall reservation form, the user will receive a verification message via email or phone containing whether his request has been confirmed or rejected.
+
+5. If the reservation is rejected, the reason will be sent via the previously chosen means of communication.
+
+6. Once the administrator approves and confirms the date, the event name will be placed on the reservation list.
+
+7. When the date and reservation are confirmed, the user can now upload the event announcement.
+
+8. When the event appears in the reservations list, you can request to volunteer in one of the available events, and the request will be saved in the reservations list.
+
+9. After sending the volunteer application, information about volunteering will be sent via the previously chosen means of communication.
+
+10. If you want to cancel the order, you must send a cancellation request.
+
+11. When sending a cancellation request, if any, the request will be deleted.
+
+12. If you want to add supplies to the hall, Fill out the discussion pledge form or select from additional request. 
+
+13. Statistics for reservation information can be viewed.
+
+14. The hall in which you attended can be evaluated by filling out the evaluation form.
+
+15. Your evaluation of the hall will be sent to the administrator.
+
+
+***
+ 
 [Details AfterEditing.drawio.pdf](https://github.com/AmjadAteq/project/files/12920859/Details.AfterEditing.drawio.pdf)
 ![DetailsAfterEditing](https://github.com/AmjadAteq/project/assets/143488634/7013c35f-65b1-43ae-a90d-6300d0098f1e)
