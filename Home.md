@@ -1,7 +1,7 @@
 # Overview
 System that allows for user booking of event halls at Umm Al-Qura University.
 
- ## About Halls Booking
+ ## A video About Halls Booking
 
 <a href="https://www.youtube.com/watch?v=40ViPM6LaV4">
 <img src="https://img.youtube.com/vi/40ViPM6LaV4/0.jpg"
