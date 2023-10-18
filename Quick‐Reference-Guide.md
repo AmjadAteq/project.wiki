@@ -13,7 +13,7 @@ of the umm Al Qura University and let for user request additions for event hall.
 
 2. to book a hall:   
   * You can see the available reservations and choose from them.  
-  * The hall reservation request form can be filled out by adding the information that suits your requirements.
+  * fill out the hall reservation request form by adding the information that suits your requirements.
 
 3. The requested reservation request will be approved by the administrator.
 
