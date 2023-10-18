@@ -22,18 +22,16 @@ If you have some troubles before the event date, you can cancel the booking. Thi
  
 3. You may enter the reason for the deletion.
 <img src="https://github.com/AmjadAteq/project/blob/main/cancel%20(2).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/cancel%20(2).png" width="500" height="300" />    
-
-***
  
         
 4. Press the submit button **"ارسال"**.     
 <img src="https://github.com/AmjadAteq/project/blob/main/cancel%20(3).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/cancel%20(3).png" width="500" height="300" />    
 
 
-***
-
 <img src="https://github.com/AmjadAteq/project/blob/main/RaneemSmartArt12.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/RaneemSmartArt12.png" width="500" height="300" /> 
  
+***
+
 
 ## Result    
 If there is a reservation, it will be canceled.  
