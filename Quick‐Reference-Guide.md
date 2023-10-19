@@ -7,11 +7,10 @@ of the umm Al Qura University and let for user request additions for event hall.
 - or Halls booking is an application, we have various tasks, including creating an account, reserving a hall, confirming the hall reservation, viewing statistics for hall reservations, posting course advertisements, evaluating halls after attendance, deleting reservations, and a checkout process.
 
 
-***
+and here you can see documentation structuring:   
 
 [<img src="https://github.com/AmjadAteq/project/assets/143488634/7013c35f-65b1-43ae-a90d-6300d0098f1e"/>](https://github.com/AmjadAteq/project/files/12920859/Details.AfterEditing.drawio.pdf)
 
-***
 
 ## How it Works(Background)?
 
@@ -48,6 +47,6 @@ of the umm Al Qura University and let for user request additions for event hall.
 15. Your evaluation of the hall will be sent to the administrator.
 
 
-***
+
 
 <img src="https://github.com/AmjadAteq/project/blob/main/Beige%20Red%20Illustrated%20Ocean%20Swimming%20Rules%20Infographic%20(2).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/Beige%20Red%20Illustrated%20Ocean%20Swimming%20Rules%20Infographic%20(2).png" width="600" height="1500" /> <img src="https://github.com/AmjadAteq/project/blob/main/%D8%B1%D9%86%D9%8A%D9%8A%D9%85.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/%D8%B1%D9%86%D9%8A%D9%8A%D9%85.png" width="600" height="1000" /> 
