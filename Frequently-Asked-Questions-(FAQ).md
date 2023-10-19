@@ -34,23 +34,23 @@ Below you will find answers to the most asked questions on Halls Booking.
 
 ***  
 **Q** \ how can I book a hall ?   
-  **A** \ To see the steps of booking a hall click here.  
+  **A** \ [Click here](https://github.com/AmjadAteq/project/wiki/Request-Booking) to see the steps of booking a hall.  
 
 ***   
 **Q** \ How will I know if my booking is confirmed?   
-  **A** \ A massage will be sent to the you that the booking is accepted.  
+  **A** \ A message will be sent to the you that the booking is accepted.  
 
 ***  
 **Q** \ Can I cancel a booking?   
-  **A** \ Yes, go to Cancel booking for more information.  
+  **A** \ Yes, [Click here](https://github.com/AmjadAteq/project/wiki/Cancel-booking) for more information.  
 
 ***  
 **Q** \ Can I ask for additional things when I book a hall?   
-  **A** \ Yes, go to Complete Booking Addition for more information.  
+  **A** \ Yes, [Click here](https://github.com/AmjadAteq/project/wiki/Complete-booking-addition) for more information.  
 
 ***  
-**Q** \ Why was my advertisment rejected?   
-  **A** \ If your adveritesment was rejected that means your booking was not confirmed.  
+**Q** \ Why was my advertisement rejected?   
+  **A** \ If your advertisement was rejected that means your booking was not confirmed.  
 
 ***   
 **Q** \ Can I evaluate a hall after an event?   
