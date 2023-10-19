@@ -3,9 +3,9 @@ You might encounter some errors while doing a specific task in Halls Booking.
 Here you will find some solutions for them.
 
 ## 1- Connection lost   
-<img src="https://github.com/AmjadAteq/project/blob/main/6CA6B6BF-FC44-4E87-8FF1-A634C7224684.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/6CA6B6BF-FC44-4E87-8FF1-A634C7224684.jpeg" width="400" height="400" />  
+<img src="https://github.com/AmjadAteq/project/blob/main/478DF6F6-B611-4DAD-BBF5-72499003814A.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/478DF6F6-B611-4DAD-BBF5-72499003814A.jpeg" width="400" height="400" />  
    
-* Check your Wi-Fi or Mobile Data: Ensure that your device is connected to a Wi-Fi network or has an active mobile data plan.  
+* Check your Wi-Fi or Mobile Data: Make sure that your device is connected to a Wi-Fi network or has an active mobile data plan.  
 
 * Check for Airplane Mode: Make sure that your device is not in "Airplane Mode" or that mobile data is not turned off.  
   
@@ -18,7 +18,7 @@ Here you will find some solutions for them.
 ## 2- Login failed  
 <img src="https://github.com/AmjadAteq/project/blob/main/6DF8BB7D-2AAD-4615-8C2D-1EBE4427E2DA.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/6DF8BB7D-2AAD-4615-8C2D-1EBE4427E2DA.jpeg" width="400" height="400" />  
   
-* Ensure that your username and password are correctly entered, paying attention to uppercase and lowercase characters.  
+* Make sure that your username and password are correctly entered, paying attention to uppercase and lowercase characters.  
   
 * Check your internet connection to ensure it is stable and that you can access other websites or services.  
   
@@ -41,7 +41,7 @@ Here you will find some solutions for them.
 ## 4- Incorrect username  
 <img src="https://github.com/AmjadAteq/project/blob/main/B3CDEB3C-9C7A-4521-884F-AA4261487BCD.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/B3CDEB3C-9C7A-4521-884F-AA4261487BCD.jpeg" width="400" height="400" />   
 
-* Ensure that you are using the correct username associated with your account.  
+* Make sure that you are using the correct username associated with your account.  
 * Verify that the username does not contain extra spaces or special characters.   
 
 
