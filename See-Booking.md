@@ -23,7 +23,7 @@ If you want to see the hall bookings, you will be able to view the hall name, co
 
  
 
-## How to see booking using table:    
+### How to see booking using table:    
 1. Choose the table icon   
 
 <img src="https://github.com/AmjadAteq/project/blob/main/seeT1.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/seeT1.pngg" width="500" height="300" /> 
@@ -35,12 +35,12 @@ If you want to see the hall bookings, you will be able to view the hall name, co
  <img src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20174103.png" data-canonical-src="[https://github.com/AmjadAteq/project/blob/main/seeT1.pngg" width="500](https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20174103.png)" height="300" />   
  
 
-## Result
+### Result
 The table will be displayed with the hall name, course name, date, and time for two weeks.
 
 
 
-## How to see booking using search:    
+### How to see booking using search:    
 1. Select the search icon.   
  
 
@@ -53,7 +53,7 @@ The table will be displayed with the hall name, course name, date, and time for 
 
 <img src="https://github.com/AmjadAteq/project/blob/main/seeS2.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/seeS2.png" width="500" height="300" />   
  
-## Result
+### Result
 The course name will be displayed with the date and time.   
 
  
