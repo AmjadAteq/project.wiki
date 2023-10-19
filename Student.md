@@ -5,10 +5,10 @@ It is one of the users types who will use this software. Anyone who studies at U
 
 ## Detailed Overview
 The student can only do 4 tasks:           
-1. [Create Account](https://github.com/AmjadAteq/project/wiki/Create-account)     
-2. [Submit Volunteer](https://github.com/AmjadAteq/project/wiki/Submit-Volunteer)     
-3. [Publish Event Content](https://github.com/AmjadAteq/project/wiki/Publish-event-content)        
-4. [Evaluate Hall](https://github.com/AmjadAteq/project/wiki/Evaluate-hall)       
+* [Create Account](https://github.com/AmjadAteq/project/wiki/Create-account)     
+* [Submit Volunteer](https://github.com/AmjadAteq/project/wiki/Submit-Volunteer)     
+* [Publish Event Content](https://github.com/AmjadAteq/project/wiki/Publish-event-content)        
+* [Evaluate Hall](https://github.com/AmjadAteq/project/wiki/Evaluate-hall)       
 
 ## Example
 Students of the College of Computer Science
