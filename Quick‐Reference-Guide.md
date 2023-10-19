@@ -45,17 +45,14 @@ and here you can see documentation structuring:
 14. The hall in which you attended can be evaluated by filling out the evaluation form.
 
 15. Your evaluation of the hall will be sent to the administrator.   
+    
+
+<img src="https://github.com/AmjadAteq/project/blob/main/Beige%20Red%20Illustrated%20Ocean%20Swimming%20Rules%20Infographic%20(2).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/Beige%20Red%20Illustrated%20Ocean%20Swimming%20Rules%20Infographic%20(2).png" width="600" height="1500" /> <img src="https://github.com/AmjadAteq/project/blob/main/%D8%B1%D9%86%D9%8A%D9%8A%D9%85.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/%D8%B1%D9%86%D9%8A%D9%8A%D9%85.png" width="600" height="1000" />   
 
 ## Glossary     
 
 
 | Word | Meaning |   
 | :----: | :--- |   
-| a    | 18  |   
-| b    | 10  |    
-
-
-
-
-
-<img src="https://github.com/AmjadAteq/project/blob/main/Beige%20Red%20Illustrated%20Ocean%20Swimming%20Rules%20Infographic%20(2).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/Beige%20Red%20Illustrated%20Ocean%20Swimming%20Rules%20Infographic%20(2).png" width="600" height="1500" /> <img src="https://github.com/AmjadAteq/project/blob/main/%D8%B1%D9%86%D9%8A%D9%8A%D9%85.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/%D8%B1%D9%86%D9%8A%D9%8A%D9%85.png" width="600" height="1000" /> 
+| Prerequisites |   |   
+| Reservation |   |
