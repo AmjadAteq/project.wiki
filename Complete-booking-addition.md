@@ -8,7 +8,7 @@
 * you must have [booked](https://github.com/AmjadAteq/project/wiki/Request-Booking) a hall.
 ## How to complete booking additions:  
 
-1. Go to Request additions to your booking "طلب اضافات للحجز"  
+Go to Request additions to your booking "طلب اضافات للحجز"  
 <img src="https://github.com/AmjadAteq/project/blob/main/5B53C4DD-A94C-49B3-A004-5EA76E9922A0.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/5B53C4DD-A94C-49B3-A004-5EA76E9922A0.jpeg" width="500" height="300" />   
 
 ***
