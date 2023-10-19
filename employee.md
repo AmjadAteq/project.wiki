@@ -6,12 +6,12 @@ He is one of the types of users who will use this software. Anyone who's teachin
 ## Detailed Overview    
 The student can only do 8 tasks:
 * [Create Account](https://github.com/AmjadAteq/project/wiki/Create-account)     
-* [Cancel Booking]()    
+* [Cancel Booking](https://github.com/AmjadAteq/project/wiki/Cancel-booking)    
 * [Publish Event Content](https://github.com/AmjadAteq/project/wiki/Publish-event-content)        
 * [Evaluate Hall](https://github.com/AmjadAteq/project/wiki/Evaluate-hall)        
-* [Confirm Booking]()     
-* [Request Booking]()     
-* [Complete Booking Addition]()     
+* [Confirm Booking](https://github.com/AmjadAteq/project/wiki/Confirm-Booking)     
+* [Request Booking](https://github.com/AmjadAteq/project/wiki/Request-Booking)     
+* [Complete Booking Addition](https://github.com/AmjadAteq/project/wiki/Complete-booking-addition)     
 * [See Booking]()      
 
 
