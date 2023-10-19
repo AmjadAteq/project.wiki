@@ -46,7 +46,13 @@ and here you can see documentation structuring:
 
 15. Your evaluation of the hall will be sent to the administrator.   
 
-## Glossary   
+## Glossary     
+
+
+| Word | Meaning |   
+| :----: | :--- |   
+| a    | 18  |   
+| b    | 10  |    
 
 
 
