@@ -23,7 +23,7 @@ If you have some troubles before the event date, you can cancel the booking. Thi
 <img src="https://github.com/AmjadAteq/project/blob/main/cancel%20(2).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/cancel%20(2).png" width="500" height="300" />    
  
         
-4. Press the submit button **"ارسال"**.     
+4. Click on the submit button **"ارسال"**.     
 <img src="https://github.com/AmjadAteq/project/blob/main/cancel%20(3).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/cancel%20(3).png" width="500" height="300" />    
 
 
