@@ -7,11 +7,11 @@ Below you will find answers to the most asked questions on Halls Booking.
 ## FAQ  
    
 **Q** \ What is halls booking?   
-  **A** \ It is a website that allows UQU users to book a hall...
+  **A** \ It is a website that allows UQU users to book a hall, evaluate the hall, volunteer for an event and much more.
 
 ***
 **Q** \ How do I create an account in halls booking?   
-  **A** \ To create an account click here.
+  **A** \ [Click here](https://github.com/AmjadAteq/project/wiki/Create-account) to see the steps to create an account.
 
 *** 
 **Q** \ Do I have to create an account to book a hall?   
