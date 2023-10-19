@@ -1,9 +1,11 @@
+[Home](https://github.com/AmjadAteq/project/wiki/Halls-Booking) | [Student](https://github.com/AmjadAteq/project/wiki/Student) | [Volunteer]() | [employee](https://github.com/AmjadAteq/project/wiki/employee) | [Manger](https://github.com/AmjadAteq/project/wiki/Manger) [<img  align="right"  src="https://github.com/AmjadAteq/project/blob/main/logooo.jpg"/>](https://github.com/AmjadAteq/project/wiki/Request-Booking)<img  align="right"  src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20135048.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20135048.png" width="60" height="60" />   
+
 ## Overview
  
 ## Requirements  
 
 * You must have an [account](https://github.com/AmjadAteq/project/wiki/Create-account).
-* you must have [booked](https://github.com/AmjadAteq/project/wiki/Request-Boo) a hall.
+* you must have [booked](https://github.com/AmjadAteq/project/wiki/Request-Booking) a hall.
 ## How to complete booking additions:  
 
 1. Go to Request additions to your booking "طلب اضافات للحجز"  
