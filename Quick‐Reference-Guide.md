@@ -44,7 +44,10 @@ and here you can see documentation structuring:
 
 14. The hall in which you attended can be evaluated by filling out the evaluation form.
 
-15. Your evaluation of the hall will be sent to the administrator.
+15. Your evaluation of the hall will be sent to the administrator.   
+
+## Glossary   
+
 
 
 
