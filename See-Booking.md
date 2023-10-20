@@ -52,8 +52,8 @@ If you want to see the Hall Bookings, this will help you view the hall name, cou
 <img src="https://github.com/AmjadAteq/project/blob/main/seeS2.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/seeS2.png" width="500" height="300" />   
  
 ## Result
-- if it is a table: The table will display the hall name, course name, date, and time for two weeks.
-- if it is a search: The course name will be displayed with the date and time.   
+- If it is a table: The table will display the hall name, course name, date, and time for two weeks.
+- If it is a search: The course name will be displayed with the date and time.   
 
  
 ## Example
