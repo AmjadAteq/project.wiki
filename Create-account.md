@@ -8,20 +8,20 @@ If you want to use the **Halls Booking** website, you must create an account. Th
 - You must be part of the university.
 - you must not have an account in (Halls Booking) website.
 
-## How to create a new account:
+## How to create an account:
 1.Click on user type "**نوع المستخدم**". 
   
 <img src="https://github.com/AmjadAteq/project/blob/main/%D9%86%D8%B5%20%D9%81%D9%82%D8%B1%D8%AA%D9%83.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/%D9%86%D8%B5%20%D9%81%D9%82%D8%B1%D8%AA%D9%83.png" width="500" height="300" /> 
 
 ***
 
-2. Choose the option that best describes you:
+2. Choose the option that best describes you.
 
 <img src="https://github.com/AmjadAteq/project/blob/main/2.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/2.png" width="500" height="300" />
 
 ***
 
-3. Write your name .
+3. Write your name.
 
 <img src="https://github.com/AmjadAteq/project/blob/main/3.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3.png" width="500" height="300" />
 
@@ -44,8 +44,7 @@ If you want to use the **Halls Booking** website, you must create an account. Th
 
 ***
 
-7. Write Your department / entity.
-
+7. Specify your department or entity.
 <img src="https://github.com/AmjadAteq/project/blob/main/7%20(2).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/7%20(2).png" width="500" height="300" />
 
 ***
@@ -68,7 +67,7 @@ If you want to use the **Halls Booking** website, you must create an account. Th
 
 ***
 
-11. Click on "**انشاء**".
+11. Click on creat "**انشاء**".
  
 <img src="https://github.com/AmjadAteq/project/blob/main/11.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/11.png" width="500" height="300" />
 
