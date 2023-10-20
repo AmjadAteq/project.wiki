@@ -1,9 +1,9 @@
 [Home](https://github.com/AmjadAteq/project/wiki) | [Student](https://github.com/AmjadAteq/project/wiki/Student) | [Volunteer](https://github.com/AmjadAteq/project/wiki/Volunteer) | [Employee](https://github.com/AmjadAteq/project/wiki/Employee) | [Manager](https://github.com/AmjadAteq/project/wiki/Manager) [<img  align="right"  src="https://github.com/AmjadAteq/project/blob/main/logooo.jpg"/>](https://github.com/AmjadAteq/project/wiki/Halls-Booking)<img  align="right"  src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20135048.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20135048.png" width="60" height="60" />   
 
 
-## overview   
-If you want to use the **Halls Booking** website, you must create an account. This will make the account creation process easy.
+## overview 
  this page you will help you to to know How to create an account, result and an example.
+
 ## Prerequisites
 - You must be part of the university.
 - you must not have an account in (Halls Booking) website.
