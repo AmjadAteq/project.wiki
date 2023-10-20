@@ -4,7 +4,7 @@
 If you have an event and want to add advertisements, this will help you add advertisements easily. 
 
 
-## Requirements 
+## Prerequisites  
 * You must have an [account](https://github.com/AmjadAteq/project/wiki/Create-account).
 * You must have [booked](https://github.com/AmjadAteq/project/wiki/Request-Booking) a hall.
 
@@ -41,7 +41,7 @@ If you have an event and want to add advertisements, this will help you add adve
   
     
 
-5. upload your advertisement.    
+5. Upload your advertisement.    
 
 <img src="https://github.com/AmjadAteq/project/blob/main/A959DB30-1E32-477E-84FC-018F052458DD.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/A959DB30-1E32-477E-84FC-018F052458DD.jpeg" width="500" height="300" />   
 
@@ -49,7 +49,7 @@ If you have an event and want to add advertisements, this will help you add adve
   
    
  
-6. click send "****ارسال****".  
+6. Click send "****ارسال****".  
 
 <img src="https://github.com/AmjadAteq/project/blob/main/3FCA6922-D5C7-4B72-9DBA-D1F99BDA3D47.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3FCA6922-D5C7-4B72-9DBA-D1F99BDA3D47.jpeg" width="500" height="300" />   
  
