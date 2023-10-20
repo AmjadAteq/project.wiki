@@ -4,6 +4,6 @@
 |   | Page | Page Number |    
 | :----:| --- | :---: | 
 | Home | Halls Booking | 1 |    
-| User Type | Student<br>Volunteer<br>Employee<br>Manger |  |    
-| Tasks | create account<br>see booking<br>request booking<br>confirm booking<br>publish event content<br>evaluate hall<br>complete booking addition<br>cancel booking<br>submit volunteers|  |  
-| Other | Frequently Asked Questions (FAQ)<br>Errors<br>Quick‐Reference Guide |  |  
+| User Type | Student<br>Volunteer<br>Employee<br>Manager | 2<br>3<br>4<br>5  |    
+| Tasks | create account<br>see booking<br>request booking<br>confirm booking<br>complete booking addition<br> publish event content<br>submit volunteers<br>cancel booking<br>evaluate hall<br>Display statistics| 6<br>7<br>8<br>9<br>10<br>11<br>12<br>13<br>14<br>15 |  
+| Other | Quick‐Reference Guide<br>Frequently Asked Questions (FAQs)<br>Glossary<br>Error Messages| 16<br>17<br>18<br>19 |  
