@@ -4,7 +4,7 @@
 It is one of the users types who will use this website. All students at Umm Al-Qura University belongs to this type.
 
 ## Detailed Overview   
-Student can only do 4 tasks:      
+Students can only do 4 tasks:      
 * [Create Account](https://github.com/AmjadAteq/project/wiki/Create-account)           
 * [Submit Volunteer](https://github.com/AmjadAteq/project/wiki/Submit-Volunteer)        
 * [Publish Event Content](https://github.com/AmjadAteq/project/wiki/Publish-event-content)      
