@@ -9,7 +9,7 @@ Display statistics. Provide the manager with different aspects of the booking ha
 
 ## How to Display statistics:  
 
-1. Click on "**الاحصائيات**".
+1. Click on Statistics "**الاحصائيات**".
 
 <img src="https://github.com/AmjadAteq/project/blob/main/satat.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/satat.png" width="500" height="300" /> 
 
