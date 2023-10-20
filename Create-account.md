@@ -39,7 +39,7 @@
 
 6. Write your phone number.
 
-<img src="https://github.com/AmjadAteq/project/blob/main/7%20(1).png"src="https://github.com/AmjadAteq/project/blob/main/7%20(1).png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/7%20(1).png" src="https://github.com/AmjadAteq/project/blob/main/7%20(1).png" width="500" height="300" />
 
 
 ***
