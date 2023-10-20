@@ -2,7 +2,8 @@
 
 
 ## overview   
-if you want to creating an account, the first step the user must take to use **Halls Booking** website. This will help you to cancel the booking so easily. 
+If you want to use the **Halls Booking** website, you must create an account. This will make the account creation process easy.
+
 ## Prerequisites
 - You must be part of the university.
 - you must not have an account in (Halls Booking) website.
