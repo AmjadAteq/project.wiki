@@ -26,7 +26,7 @@ If you want to use the **Halls Booking** website, you must create an account. Th
 <img src="https://github.com/AmjadAteq/project/blob/main/3.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3.png" width="500" height="300" />
 
 ***
-4. Log in as in the "تسجيل الدخول ك" field.
+4. Choose from "**تسجيل الدخول ك**".
 <img src="https://github.com/AmjadAteq/project/blob/main/3%20(2).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3%20(2).png" width="500" height="300" />
 
 ***
