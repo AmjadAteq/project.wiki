@@ -4,7 +4,7 @@
 ## Overview  
 Below you will find answers to the most asked questions on Halls Booking.  
 
-## FAQ  
+## FAQs  
    
 **Q** \ What is halls booking?   
   **A** \ It is a website that allows UQU users to book a hall, evaluate the hall, volunteer for an event and much more.
