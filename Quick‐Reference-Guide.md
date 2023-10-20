@@ -17,7 +17,7 @@ If you have any questions you may find it here, or as simple as just contact us.
  
 <img src="https://github.com/AmjadAteq/project/blob/main/Coommandd.png" src="https://github.com/AmjadAteq/project/blob/main/Coommandd.png" width="500" height="800" />    
       
-**more details:**
+**For more details:**
 1. All members from within the university can only register on the website using their university email and some personal information.
 
 2. To book a hall:   
