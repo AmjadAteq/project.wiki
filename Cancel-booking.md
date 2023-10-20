@@ -2,29 +2,31 @@
 
 
 ## Overview
-If you have some troubles before the event date, you can cancel the booking. This will help you to cancel the booking so easily.  
-## Requirements
+If you have some troubles before the event date, you can cancel the booking. This page will help you to know how to cancel the booking, the result, and an example.     
+  
+## Prerequisites    
 - You must have an [account](https://github.com/AmjadAteq/project/wiki/Create-account). 
-- You must have [booked](https://github.com/AmjadAteq/project/wiki/Request-Booking) a hall.
+- You must have [booked](https://github.com/AmjadAteq/project/wiki/Request-Booking) a hall.        
+
 ## How to cancel booking:   
 1. Click on Request deleting booking **"طلب حذف حجز"**.
    
-<img src="https://github.com/AmjadAteq/project/blob/main/1.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />    
+<img src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />    
 
 ***
 
 
 2. Choose the name of your event.   
-<img src="https://github.com/AmjadAteq/project/blob/main/cancel%20(1).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/cancel%20(1).png" width="500" height="300" />  
+<img src="https://github.com/AmjadAteq/project/blob/main/cancel%20(1).png" width="500" height="300" />  
 
 ***
  
 3. You may enter the reason for the deletion.
-<img src="https://github.com/AmjadAteq/project/blob/main/cancel%20(2).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/cancel%20(2).png" width="500" height="300" />    
+<img src="https://github.com/AmjadAteq/project/blob/main/cancel%20(2).png" width="500" height="300" />    
  
         
 4. Click on the submit button **"ارسال"**.     
-<img src="https://github.com/AmjadAteq/project/blob/main/cancel%20(3).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/cancel%20(3).png" width="500" height="300" />    
+<img src="https://github.com/AmjadAteq/project/blob/main/cancel%20(3).png" width="500" height="300" />    
 
 
 
@@ -36,7 +38,7 @@ If you have some troubles before the event date, you can cancel the booking. Thi
 If there is a booking, it will be canceled.  
   
 ## Example      
-<img src="https://github.com/AmjadAteq/project/blob/main/cancel.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/cancel.png" width="500" height="300" />   
+<img src="https://github.com/AmjadAteq/project/blob/main/cancel.png" width="500" height="300" />   
 
 ## For more information   
 <img src="https://github.com/AmjadAteq/project/blob/main/RaneemSmartArt12.png" width="500" height="300" /> 
