@@ -16,7 +16,7 @@ Display statistics. Provide the manager with different aspects of the booking ha
 ***
 
 ## Result    
-The statistics page will appear
+The statistics page will be displayed.
 
 ## Example
 
