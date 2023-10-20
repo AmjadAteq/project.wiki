@@ -45,7 +45,10 @@ and here you can see documentation structuring:
 
 <img src="https://github.com/AmjadAteq/project/blob/main/Beige%20Red%20Illustrated%20Ocean%20Swimming%20Rules%20Infographic%20(2).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/Beige%20Red%20Illustrated%20Ocean%20Swimming%20Rules%20Infographic%20(2).png" width="600" height="1500" /> <img src="https://github.com/AmjadAteq/project/blob/main/%D8%B1%D9%86%D9%8A%D9%8A%D9%85.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/%D8%B1%D9%86%D9%8A%D9%8A%D9%85.png" width="600" height="1000" />   
 
-## interfaces    
+## interfaces
+
+![image](https://github.com/AmjadAteq/project/blob/main/5D8F3FCB-654F-492A-A6E7-AF84E7EA1643.jpeg)
+    
 
 ## Glossary     
 
