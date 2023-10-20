@@ -2,6 +2,11 @@
 
 ## Overview  
 
+The purpose of our documentation is to make it easier for the user to use the software (booking of event halls at Umm Al-Qura University) such as Request Booking, Publish event content, Submit Volunteers, etc.
+First of all, you must be a part of the uqu community, which means you should use your official email, there is different access for each task for the employees, students, managers, and even volunteers. 
+
+For example, Request Booking is just access for managers and employees, the main goal of it is to reserve the hall and publish event content access for managers, employees, and students the main goal is to publish your event and Display it on the main page, evaluate hall access for employees and students the main goal of it to Evaluate the hall and make it better,  Submit Volunteer access for students, and volunteer the goal is to Add volunteers. 
+If you have any questions you may found it here, or as simple as just contact us.
 
 and here you can see documentation structuring:   
 
