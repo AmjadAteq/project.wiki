@@ -9,7 +9,9 @@ For example, Request Booking is just access for managers and employees, the main
 If you have any questions you may find it here, or as simple as just contact us.
 
 
-## Commands:     
+## Commands: 
+    
+<img src="https://github.com/AmjadAteq/project/blob/main/Coommandd.png" src="https://github.com/AmjadAteq/project/blob/main/Coommandd.png" width="500" height="300" />   
 
 1. All members from within the university can only register on the website using their university email and some personal information.
 
@@ -42,9 +44,7 @@ If you have any questions you may find it here, or as simple as just contact us.
 14. The hall in which you attended can be evaluated by filling out the evaluation form.
 
 15. Your evaluation of the hall will be sent to the administrator.   
-    
-
-<img src="[https://github.com/AmjadAteq/project/blob/main/Beige%20Red%20Illustrated%20Ocean%20Swimming%20Rules%20Infographic%20(2).png" width="600" height="1500" /><img src="https://github.com/AmjadAteq/project/blob/main/%D8%B1%D9%86%D9%8A%D9%8A%D9%85.png](https://github.com/AmjadAteq/project/blob/main/Coommandd.png)" width="600" height="1000" />   
+      
 
 ## Interface elements:    
 Interface varies depending on the type of user:    
