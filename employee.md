@@ -4,7 +4,7 @@
 It is one of the types of users who will use this software. Anyone who's teaching or works at Umm Al-Qura University belongs to this type.  
 
 ## Detailed Overview    
-The student can only do 8 tasks:
+Employees can only do 8 tasks:
 * [Create Account](https://github.com/AmjadAteq/project/wiki/Create-account)     
 * [Cancel Booking](https://github.com/AmjadAteq/project/wiki/Cancel-booking)    
 * [Publish Event Content](https://github.com/AmjadAteq/project/wiki/Publish-event-content)        
