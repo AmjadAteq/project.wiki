@@ -57,6 +57,9 @@ and here you can see documentation structuring:
 
 <img src="https://github.com/AmjadAteq/project/blob/main/C31D012D-8D68-48EA-AA7F-A1498A3CA728.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/5B53C4DD-A94C-49B3-A004-5EA76E9922A0.jpeg" width="500" height="300" />
 
+<img src="https://github.com/AmjadAteq/project/blob/main/AED6C369-2C4D-46CA-A86A-1B8F25CD180C.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/5B53C4DD-A94C-49B3-A004-5EA76E9922A0.jpeg" width="500" height="300" />
+
+
 | Word | Meaning |   
 | :----: | :--- |   
 |  administrator | someone who helps to manage an organization  |   
