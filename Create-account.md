@@ -3,7 +3,7 @@
 
 ## overview   
 If you want to use the **Halls Booking** website, you must create an account. This will make the account creation process easy.
-
+ this page you will help you to to know How to create an account, result and an example.
 ## Prerequisites
 - You must be part of the university.
 - you must not have an account in (Halls Booking) website.
