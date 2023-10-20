@@ -77,8 +77,8 @@ If you want to use the **Halls Booking** website, you must create an account. Th
 ## Result
 - Your account has been created successfully.   
 - **Can not create an account**:  
-     . If you are not From the university, a message will appear (you cannot create an account ).      
-     . if you enter an account that is already signed in, a message will appear containing (you have already created an account before).  
+     - If you are not From the university, a message will appear (you cannot create an account ).      
+     - if you enter an account that is already signed in, a message will appear containing (you have already created an account before).  
 
 
 ## Example
