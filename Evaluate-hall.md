@@ -4,7 +4,7 @@
 
 If you attended a course, then you can evaluate it. this page will help you on how to evaluate the hall, the results, and an example.
 
-## Requirements 
+## Prerequisites 
 * You must have an [account](https://github.com/AmjadAteq/project/wiki/Create-account).   
 * You must attend the entire course.
 
