@@ -1,10 +1,10 @@
 [Home](https://github.com/AmjadAteq/project/wiki/Halls-Booking) | [Student](https://github.com/AmjadAteq/project/wiki/Student) | [Volunteer]() | [employee](https://github.com/AmjadAteq/project/wiki/employee) | [Manger](https://github.com/AmjadAteq/project/wiki/Manger) [<img  align="right"  src="https://github.com/AmjadAteq/project/blob/main/logooo.jpg"/>](https://github.com/AmjadAteq/project/wiki/Halls-Booking)<img  align="right"  src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20135048.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20135048.png" width="60" height="60" />   
 
 ## Overview    
-It is one of the users types who will use this software. Only the Head of the Booking Halls Department at Umm Al-Qura University belongs to this type.  
+It is one of the users types who will use this website. Only the Head of the Booking Halls Department at Umm Al-Qura University belongs to this type.  
 
 ## Detailed Overview    
-The manger can only do 8 tasks:
+The manager can only do 8 tasks:
 * [Create Account](https://github.com/AmjadAteq/project/wiki/Create-account)     
 * [Cancel Booking](https://github.com/AmjadAteq/project/wiki/Cancel-booking)    
 * [Publish Event Content](https://github.com/AmjadAteq/project/wiki/Publish-event-content)        
@@ -15,4 +15,4 @@ The manger can only do 8 tasks:
 * [See Booking](https://github.com/AmjadAteq/project/wiki/See-Booking)   
 
 ## Example    
-Manger of the Booking Halls Department at Umm Al-Qura University
+Manager of the Booking Halls Department at Umm Al-Qura University
