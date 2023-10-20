@@ -9,6 +9,9 @@ For example, Request Booking is just access for managers and employees, the main
 If you have any questions you may find it here, or as simple as just contact us.
 
 
+***
+
+
 ## Commands: 
 
 **Here you will find a graphic:**
@@ -50,6 +53,9 @@ If you have any questions you may find it here, or as simple as just contact us.
 
 15. Your evaluation of the hall will be sent to the administrator.   
       
+
+***
+
 
 ## Interface elements:    
 Interface varies depending on the type of user:    
