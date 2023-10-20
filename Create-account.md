@@ -6,22 +6,22 @@ Creating account is the first step the user must take to use (Booking Halls) app
 
 ## Requirements 
 - You must be part of the university.
-- you must not have an account in (Halls booking) application.
+- you must not have an account in (Halls Booking) website.
 
 ## How to create a new account:
-1.Click on "**نوع المستخدم**". 
+1.Click on user type "**نوع المستخدم**". 
   
 <img src="https://github.com/AmjadAteq/project/blob/main/%D9%86%D8%B5%20%D9%81%D9%82%D8%B1%D8%AA%D9%83.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/%D9%86%D8%B5%20%D9%81%D9%82%D8%B1%D8%AA%D9%83.png" width="500" height="300" /> 
 
 ***
 
-2. select the option that best describes you:
+2. Choose the option that best describes you:
 
 <img src="https://github.com/AmjadAteq/project/blob/main/2.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/2.png" width="500" height="300" />
 
 ***
 
-3. Enter your name in the "الاسم" field.
+3. Write your name .
 
 <img src="https://github.com/AmjadAteq/project/blob/main/3.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3.png" width="500" height="300" />
 
@@ -31,37 +31,37 @@ Creating account is the first step the user must take to use (Booking Halls) app
 
 ***
 
-5. Enter your university email in the "البريد الجامعي" field.
+5. Write your university email.
 
 <img src="https://github.com/AmjadAteq/project/blob/main/5.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/5.png" width="500" height="300" />
 
 ***
 
-6. Enter your phone number in the " رقم الهاتف" field.
+6. Write your phone number.
 
 <img src="https://github.com/AmjadAteq/project/blob/main/7%20(1).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/7%20(1).png" width="500" height="300" />
 
 
 ***
 
-7. Enter Your department / entity in the " القسم / الجهة " field.
+7. Write Your department / entity.
 
 <img src="https://github.com/AmjadAteq/project/blob/main/7%20(2).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/7%20(2).png" width="500" height="300" />
 
 ***
 
-8. select the option that best describes you: "طالبة" or "موظفة".
+8. Choose if you are a student or staff member.
 
 <img src="https://github.com/AmjadAteq/project/blob/main/8.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/8.png" width="500" height="300" />
 
 ***
-9. Enter your username in the " اسم المستخدم" field.
+9. Write your username.
 
 <img src="https://github.com/AmjadAteq/project/blob/main/9.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/9.png" width="500" height="300" />
 
 ***
 
-10. Enter your password. 
+10. Write your password. 
 
 <img src="https://github.com/AmjadAteq/project/blob/main/%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%A8%D8%AF%D9%88%D9%86%20%D8%B9%D9%86%D9%88%D8%A7%D9%86.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%A8%D8%AF%D9%88%D9%86%20%D8%B9%D9%86%D9%88%D8%A7%D9%86.png" width="500" height="300" />
 
