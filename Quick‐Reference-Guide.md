@@ -47,7 +47,8 @@ and here you can see documentation structuring:
 
 ## interfaces
 
-![image](https://github.com/AmjadAteq/project/blob/main/5D8F3FCB-654F-492A-A6E7-AF84E7EA1643.jpeg)
+<img src="https://github.com/AmjadAteq/project/blob/main/5D8F3FCB-654F-492A-A6E7-AF84E7EA1643.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/5B53C4DD-A94C-49B3-A004-5EA76E9922A0.jpeg" width="500" height="300" />   
+
     
 
 ## Glossary     
