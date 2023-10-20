@@ -4,7 +4,7 @@
 
 if you want to book a hall . this page will help you on how to booking the hall, the results, and an example.
 
-## Requirements 
+## Prerequisites 
 
 * You must have an [account](https://github.com/AmjadAteq/project/wiki/Create-account).
 
