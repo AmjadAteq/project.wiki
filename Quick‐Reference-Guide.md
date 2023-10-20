@@ -46,7 +46,8 @@ If you have any questions you may found it here, or as simple as just contact us
 
 <img src="https://github.com/AmjadAteq/project/blob/main/Beige%20Red%20Illustrated%20Ocean%20Swimming%20Rules%20Infographic%20(2).png" width="600" height="1500" /><img src="https://github.com/AmjadAteq/project/blob/main/%D8%B1%D9%86%D9%8A%D9%8A%D9%85.png" width="600" height="1000" />   
 
-## Interface elements:   
+## Interface elements:    
+Interface varies depending on the type of user:    
 
 <img src="https://github.com/AmjadAteq/project/blob/main/5D8F3FCB-654F-492A-A6E7-AF84E7EA1643.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/5B53C4DD-A94C-49B3-A004-5EA76E9922A0.jpeg" width="500" height="300" />   
 
