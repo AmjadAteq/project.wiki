@@ -3,7 +3,7 @@
 ## overview
  if you are a manager and want to display statistics, this page will help you to know how to display statistics, the result, and an example.
 
-## Requirements
+## Prerequisites
 - You must be a manager.
 - You must have an [account](https://github.com/AmjadAteq/project/wiki/Create-account).
 
