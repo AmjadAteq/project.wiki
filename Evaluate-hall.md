@@ -9,7 +9,7 @@ You attended a course and want to evaluate it to increase the level of the instr
 * You must attend the entire course.
 
 ## How to Evaluate hall:
-1. Go to Hall evaluation (تقييم القاعات)
+1. Click on Hall evaluation "تقييم القاعات".
 <img src="https://github.com/AmjadAteq/project/blob/main/B0ECA99C-4805-4B8B-BC85-7DE351057836.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
 
 ***
@@ -35,7 +35,7 @@ You attended a course and want to evaluate it to increase the level of the instr
 
 ***
 
-6. Press the submit button "ارسال".
+6. Click on the submit button "ارسال".
 <img src="https://github.com/AmjadAteq/project/blob/main/637D5E6D-E129-4AA9-8E56-B2BBA4CAE9A9.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />
 
 ***
