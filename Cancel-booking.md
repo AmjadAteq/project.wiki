@@ -1,4 +1,4 @@
-[Home](https://github.com/AmjadAteq/project/wiki) | [Student](https://github.com/AmjadAteq/project/wiki/Student) | [Volunteer](https://github.com/AmjadAteq/project/wiki/Volunteer) | [Employee](https://github.com/AmjadAteq/project/wiki/Employee) | [Manager](https://github.com/AmjadAteq/project/wiki/Manager) [<img  align="right"  src="https://github.com/AmjadAteq/project/blob/main/logooo.jpg"/>](https://github.com/AmjadAteq/project/wiki/Request-Booking)<img  align="right"  src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20135048.png" width="60" height="60" />  
+[Home](https://github.com/AmjadAteq/project/wiki) | [Student](https://github.com/AmjadAteq/project/wiki/Student) | [Volunteer](https://github.com/AmjadAteq/project/wiki/Volunteer) | [Employee](https://github.com/AmjadAteq/project/wiki/Employee) | [Manager](https://github.com/AmjadAteq/project/wiki/Manager) | [TOC](https://github.com/AmjadAteq/project/wiki/Table-of-content-(TOC)) [<img  align="right"  src="https://github.com/AmjadAteq/project/blob/main/logooo.jpg"/>](https://github.com/AmjadAteq/project/wiki/Request-Booking)<img  align="right"  src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20135048.png" width="60" height="60" />  
 
 
 ## Overview
@@ -11,7 +11,7 @@ If you have some troubles before the event date, you can cancel the booking. Thi
 ## How to cancel booking:   
 1. Click on Request deleting booking **"طلب حذف حجز"**.
    
-<img src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="300" />    
+<img src="https://github.com/AmjadAteq/project/blob/main/11.jpg" width="500" height="300" />    
 
 ***
 
@@ -44,4 +44,4 @@ If there is a booking, it will be canceled.
 <img src="https://github.com/AmjadAteq/project/blob/main/RaneemSmartArt12.png" width="500" height="300" /> 
 
 ***   
-[contact us](mailto:Ran.bokhari21@gmail.com)  |  [about us]() <img  align="right" src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20135048.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20135048.png" width="60" height="60" />
+[contact us](mailto:Ran.bokhari21@gmail.com)  |  [about us]() | [FAQs](https://github.com/AmjadAteq/project/wiki/Frequently-Asked-Questions-(FAQs)) <img  align="right" src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20135048.png" width="60" height="60" />
