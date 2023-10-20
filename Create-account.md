@@ -1,9 +1,8 @@
 [Home](https://github.com/AmjadAteq/project/wiki/Halls-Booking) | [Student](https://github.com/AmjadAteq/project/wiki/Student) | [Volunteer]() | [employee](https://github.com/AmjadAteq/project/wiki/employee) | [Manger](https://github.com/AmjadAteq/project/wiki/Manger) [<img  align="right"  src="https://github.com/AmjadAteq/project/blob/main/logooo.jpg"/>](https://github.com/AmjadAteq/project/wiki/Halls-Booking)<img  align="right"  src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20135048.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20135048.png" width="60" height="60" />   
 
 
-## overview 
-Creating account is the first step the user must take to use (Booking Halls) application. This process requires providing personal information such as name, email address, username, password, etc.
-
+## overview   
+if you want to creating an account, the first step the user must take to use **Halls Booking** website. This will help you to cancel the booking so easily. 
 ## Prerequisites
 - You must be part of the university.
 - you must not have an account in (Halls Booking) website.
