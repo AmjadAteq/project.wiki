@@ -2,7 +2,7 @@
 
 
 ## overview 
- if you want to create an account, this page will you help you to know how to create an account, result and an example.
+ if you are a part of the university and want to create an account, this page will help you to know how to create an account, results, and an example.
 
 ## Prerequisites
 - You must be part of the university.
