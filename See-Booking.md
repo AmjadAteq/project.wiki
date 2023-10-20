@@ -32,7 +32,8 @@ If you want to see the Hall Bookings, this will help you view the hall name, cou
   
  
 2. You will be directed to the table page.   
- <img src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20174103.png" data-canonical-src="[https://github.com/AmjadAteq/project/blob/main/seeT1.pngg" width="500](https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20174103.png)" height="300" />   
+
+<img src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20174103.png" width="500" height="300" />   
  
 
 
