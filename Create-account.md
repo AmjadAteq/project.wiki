@@ -23,53 +23,53 @@
 
 3. Write your name.
 
-<img src="https://github.com/AmjadAteq/project/blob/main/3.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3.png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/3.png" src="https://github.com/AmjadAteq/project/blob/main/3.png" width="500" height="300" />
 
 ***
 4. Choose from "**تسجيل الدخول ك**".
-<img src="https://github.com/AmjadAteq/project/blob/main/3%20(2).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3%20(2).png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/3%20(2).png" src="https://github.com/AmjadAteq/project/blob/main/3%20(2).png" width="500" height="300" />
 
 ***
 
 5. Write your university email.
 
-<img src="https://github.com/AmjadAteq/project/blob/main/5.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/5.png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/5.png" src="https://github.com/AmjadAteq/project/blob/main/5.png" width="500" height="300" />
 
 ***
 
 6. Write your phone number.
 
-<img src="https://github.com/AmjadAteq/project/blob/main/7%20(1).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/7%20(1).png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/7%20(1).png"src="https://github.com/AmjadAteq/project/blob/main/7%20(1).png" width="500" height="300" />
 
 
 ***
 
 7. Specify your department or entity.
-<img src="https://github.com/AmjadAteq/project/blob/main/7%20(2).png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/7%20(2).png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/7%20(2).png" src="https://github.com/AmjadAteq/project/blob/main/7%20(2).png" width="500" height="300" />
 
 ***
 
 8. Choose if you are a student or staff member.
 
-<img src="https://github.com/AmjadAteq/project/blob/main/8.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/8.png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/8.png" src="https://github.com/AmjadAteq/project/blob/main/8.png" width="500" height="300" />
 
 ***
 9. Write your username.
 
-<img src="https://github.com/AmjadAteq/project/blob/main/9.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/9.png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/9.png" src="https://github.com/AmjadAteq/project/blob/main/9.png" width="500" height="300" />
 
 ***
 
 10. Write your password. 
 
-<img src="https://github.com/AmjadAteq/project/blob/main/%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%A8%D8%AF%D9%88%D9%86%20%D8%B9%D9%86%D9%88%D8%A7%D9%86.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%A8%D8%AF%D9%88%D9%86%20%D8%B9%D9%86%D9%88%D8%A7%D9%86.png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%A8%D8%AF%D9%88%D9%86%20%D8%B9%D9%86%D9%88%D8%A7%D9%86.png" src="https://github.com/AmjadAteq/project/blob/main/%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%A8%D8%AF%D9%88%D9%86%20%D8%B9%D9%86%D9%88%D8%A7%D9%86.png" width="500" height="300" />
 
 
 ***
 
 11. Click on creat "**انشاء**".
  
-<img src="https://github.com/AmjadAteq/project/blob/main/11.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/11.png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/11.png" src="https://github.com/AmjadAteq/project/blob/main/11.png" width="500" height="300" />
 
 ***
 
