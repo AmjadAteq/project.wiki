@@ -2,14 +2,16 @@
 
 
 ## Definition of terms    
-| Word | Meaning |   
+| Word |    Meaning |   
 | :----: | :--- |   
-|  administrator | someone who helps to manage an organization  |   
-| advertisement | a notice, picture or film telling people about a product, job or service  |    
-| description |  a piece of writing or speech that says what somebody/something is like |   
-| distribute |  to share something between a number of people |   
-| evaluation | the act of forming an opinion of the amount, value or quality of something after thinking about it carefully  |   
-|encounter | to experience something  |  
-| prerequisites |  something that must exist or happen before something else can happen or be done |   
-|reservation |   |   
-| volunteers | a person who does a job without being paid for it  |
+| Administrator | Someone who helps to manage an organization.  |   
+| Advertisement | A notice, picture, or film telling people about a product, event, or service.  |    
+| Description | A piece of writing or speech that says what somebody/something is like. |   
+| Distribute | To share something between several people. |   
+| Evaluation | The act of forming an opinion of the amount, value, or quality of something after thinking about it carefully.  |   
+| External | Belonging to or forming the outer surface or structure of something |      
+| Encounter | To experience something.  |    
+| Internal | Existing or occurring within an organization.  |    
+| Prerequisites | Something that must exist or happen before something else can happen or be done. |   
+| Requirements | A thing that is needed or wanted.  |    
+| Volunteer | A person who does a job without being paid for it.  |
