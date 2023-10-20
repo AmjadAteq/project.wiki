@@ -3,7 +3,7 @@
 ## Table of content
 |   | Page | Page Number |    
 | :----:| --- | :---: | 
-| Home | Halls Booking | 1 |    
-| User Type | Student<br>Volunteer<br>Employee<br>Manager | 2<br>3<br>4<br>5  |    
-| Tasks | create account<br>see booking<br>request booking<br>confirm booking<br>complete booking addition<br> publish event content<br>submit volunteers<br>cancel booking<br>evaluate hall<br>Display statistics| 6<br>7<br>8<br>9<br>10<br>11<br>12<br>13<br>14<br>15 |  
-| Other | Quick‐Reference Guide<br>Frequently Asked Questions (FAQs)<br>Glossary<br>Error Messages| 16<br>17<br>18<br>19 |  
+| Home | [Home](https://github.com/AmjadAteq/project/wiki) | 1 |    
+| User Type | [Student](https://github.com/AmjadAteq/project/wiki/Student)<br>[Volunteer](https://github.com/AmjadAteq/project/wiki/Volunteer)<br>[Employee](https://github.com/AmjadAteq/project/wiki/Employee)<br>[Manager](https://github.com/AmjadAteq/project/wiki/Manager) | 2<br>3<br>4<br>5  |    
+| Tasks | [Create Account](https://github.com/AmjadAteq/project/wiki/Create-account)<br>[See Booking](https://github.com/AmjadAteq/project/wiki/See-Booking)<br>[Request Booking](https://github.com/AmjadAteq/project/wiki/Request-Booking)<br>[Confirm Booking](https://github.com/AmjadAteq/project/wiki/Confirm-Booking)<br>[Complete Booking Addition](https://github.com/AmjadAteq/project/wiki/Complete-booking-addition)<br> [Publish Event Content](https://github.com/AmjadAteq/project/wiki/Publish-event-content)<br>[Submit Volunteers](https://github.com/AmjadAteq/project/wiki/Submit-Volunteer)<br>[Cancel Booking](https://github.com/AmjadAteq/project/wiki/Cancel-booking)<br>[Evaluate Hall](https://github.com/AmjadAteq/project/wiki/Evaluate-hall)<br>[Display Statistics](https://github.com/AmjadAteq/project/wiki/Display-statistics)| 6<br>7<br>8<br>9<br>10<br>11<br>12<br>13<br>14<br>15 |  
+| Other | [Quick‐Reference Guide](https://github.com/AmjadAteq/project/wiki/Quick%E2%80%90Reference-Guide)<br>[Frequently Asked Questions (FAQs)](https://github.com/AmjadAteq/project/wiki/Frequently-Asked-Questions-(FAQs))<br>[Glossary](https://github.com/AmjadAteq/project/wiki/Glossary)<br>[Error Messages](https://github.com/AmjadAteq/project/wiki/Error-Messages)| 16<br>17<br>18<br>19 |  
