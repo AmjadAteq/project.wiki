@@ -1,13 +1,13 @@
 [Home](https://github.com/AmjadAteq/project/wiki) | [Student](https://github.com/AmjadAteq/project/wiki/Student) | [Volunteer](https://github.com/AmjadAteq/project/wiki/Volunteer) | [Employee](https://github.com/AmjadAteq/project/wiki/Employee) | [Manager](https://github.com/AmjadAteq/project/wiki/Manager) [<img  align="right"  src="https://github.com/AmjadAteq/project/blob/main/logooo.jpg"/>](https://github.com/AmjadAteq/project/wiki/Create-account)<img  align="right"  src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20135048.png" width="60" height="60" />   
 
 ## Overview
-Submit Volunteer allows the user to become a volunteer.
+If you want to become a volunteer. this page will help you on how to volunteer, the results, and an example.
 
 ## Requirements 
 - You must be part of the university.  
 * You must have an [account](https://github.com/AmjadAteq/project/wiki/Create-account).
 
-## How to volunteer :
+## How to volunteer:
 1. Click on "**تقديم متطوع**".
 
 <img src="https://github.com/AmjadAteq/project/blob/main/CDA7B80E-81AF-4BD9-8B4F-C06B4E613EA6.jpeg" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/3%20(2).png" width="500" height="300" />
