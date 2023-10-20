@@ -3,7 +3,7 @@
 ## Overview
 If you are an employee or manager, you have the right to accept or reject booking requests. This page will help you to know how to confirm the booking, the result, and an example.  
 
-## Requirements   
+## Prerequisites   
 - You must be an employee or a manager.  
 - You must have an [account](https://github.com/AmjadAteq/project/wiki/Create-account). 
 
@@ -11,14 +11,14 @@ If you are an employee or manager, you have the right to accept or reject bookin
 ## How to confirm booking:   
 1. Click on Confirm Booking **"تأكيد الحجوزات"**.   
    
-<img src="https://github.com/AmjadAteq/project/blob/main/confirm.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/confirm.png" width="500" height="300" />   
+<img src="https://github.com/AmjadAteq/project/blob/main/confirm.png"  width="500" height="300" />   
 
 ***
 
 2. Choose order status:
     - if you want to **accept** the request, click on the **green** circle.  
     - if you want to **reject** the request, click on the **red** circle.   
-<img src="https://github.com/AmjadAteq/project/blob/main/confirm2.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/confirm2.png" width="500" height="400" />   
+<img src="https://github.com/AmjadAteq/project/blob/main/confirm2.png" width="500" height="400" />   
 
 
 ## Result     
@@ -28,4 +28,4 @@ If you are an employee or manager, you have the right to accept or reject bookin
 
 If you reject it, a message will be sent to the user that the booking is not accepted with reasons.     
 ## Example      
-<img src="https://github.com/AmjadAteq/project/blob/main/confirm%20ex.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/confirm%20ex.png" width="500" height="400" />   
+<img src="https://github.com/AmjadAteq/project/blob/main/confirm%20ex.png" width="500" height="400" />   
