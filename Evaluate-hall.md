@@ -2,7 +2,7 @@
 
 ## Overview 
 
-if you attended a course and want to evaluate it, this page will help you on how to evaluate the hall, the results, and an example.
+if you attended a course and want to evaluate it. this page will help you on how to evaluate the hall, the results, and an example.
 
 ## Requirements 
 * You must have an [account](https://github.com/AmjadAteq/project/wiki/Create-account).   
