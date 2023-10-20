@@ -44,4 +44,7 @@ If there is a booking, it will be canceled.
 <img src="https://github.com/AmjadAteq/project/blob/main/RaneemSmartArt12.png" width="500" height="300" /> 
 
 ***   
-[contact us](mailto:Ran.bokhari21@gmail.com)  |  [about us](https://github.com/AmjadAteq/project/blob/main/Halls%20Booking.pdf) | [FAQs](https://github.com/AmjadAteq/project/wiki/Frequently-Asked-Questions-(FAQs)) <img  align="right" src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20135048.png" width="60" height="60" />
+[contact us](mailto:Ran.bokhari21@gmail.com)  |  [about us](file:///C:/Users/96656/Downloads/Halls%20Booking.pdf) | [FAQs](https://github.com/AmjadAteq/project/wiki/Frequently-Asked-Questions-(FAQs)) <img  align="right" src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20135048.png" width="60" height="60" />      
+
+[about us](file:///C:/Users/96656/Downloads/Halls%20Booking.pdf)
+  
