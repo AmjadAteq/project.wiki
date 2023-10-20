@@ -17,20 +17,11 @@ Below you will find answers to the most asked questions on Halls Booking.
 **Q** \ Do I have to create an account to book a hall?   
   **A** \ Yes, you must have an account to be able to book a hall.  
 
-***
-  
- 
-**Q** \ Do I have to be part of the university to book a hall?   
-  **A** \ Yes.
 
 ***
 
 **Q** \ Why can I not create an account?   
   **A** \ You must be part of Umm Al-Qura university , if you are not then you can not create an account.  
-
-*** 
-**Q** \  How can I see the bookings?   
- **A** \ You can display the bookings as a table or by search.
 
 ***  
 **Q** \ how can I book a hall ?   
@@ -54,7 +45,7 @@ Below you will find answers to the most asked questions on Halls Booking.
 
 ***   
 **Q** \ Can I evaluate a hall after an event?   
-  **A** \ Yes, you can evaluate the hall after attending the course.   
+  **A** \ Yes, you can evaluate the hall after attending the course. [Click here](https://github.com/AmjadAteq/project/wiki/Evaluate-hall) for more information. 
 
 ***  
 **Q** \ Do I have to be part of the university to volunteer for an event?   
