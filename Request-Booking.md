@@ -2,14 +2,14 @@
 
 ## Overview
 
-Should you wish to make a reservation for a hall, we kindly request that you follow the process outlined below
+if you want to book a hall . this page will help you on how to booking the hall, the results, and an example.
 
 ## Requirements 
 
 * You must have an [account](https://github.com/AmjadAteq/project/wiki/Create-account).
 
 ## How to Request Booking:
-1. click at booking request **"طلب الحجز"**.
+1. click on booking request **"طلب الحجز"**.
 
 <img src="https://github.com/AmjadAteq/project/blob/main/846A7187-3DBA-45D1-8C50-26BE71278570.jpeg" width="500" height="300" />
 
@@ -45,7 +45,7 @@ Should you wish to make a reservation for a hall, we kindly request that you fol
 
 ***
 
-7. click at the party requesting the booking.
+7. click on the party requesting the booking.
 
 <img src="https://github.com/AmjadAteq/project/blob/main/6400C339-2919-4FA1-B0B4-5FACB4B732AF.jpeg" width="500" height="300" />
 
@@ -75,7 +75,7 @@ Should you wish to make a reservation for a hall, we kindly request that you fol
 
 ***
 
-12. click at the submit button **ارسال**.
+12. click on the submit button **"ارسال"**.
 
 <img src="https://github.com/AmjadAteq/project/blob/main/3C4C3C48-E345-441B-90CD-5648A188A716.jpeg" width="500" height="300" />
 
