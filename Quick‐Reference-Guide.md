@@ -11,7 +11,9 @@ If you have any questions you may find it here, or as simple as just contact us.
 
 ## Commands: 
     
-<img src="https://github.com/AmjadAteq/project/blob/main/Coommandd.png" src="https://github.com/AmjadAteq/project/blob/main/Coommandd.png" width="500" height="300" />   
+<img src="https://github.com/AmjadAteq/project/blob/main/1.png" src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="1200" />              
+ 
+<img src="https://github.com/AmjadAteq/project/blob/main/Coommandd.png" src="https://github.com/AmjadAteq/project/blob/main/Coommandd.png" width="500" height="800" />   
 
 1. All members from within the university can only register on the website using their university email and some personal information.
 
