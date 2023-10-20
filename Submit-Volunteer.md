@@ -14,7 +14,7 @@ If you want to become a volunteer. This page will help you on how to volunteer, 
 
 ***
 
-2. Click on "الفعاليات المقترحة".
+2. Click on "**الفعاليات المقترحة**".
 
 <img src="https://github.com/AmjadAteq/project/blob/main/8E1F9CE1-A832-4A2B-9A1C-2B0C2828B1B7.jpeg" src="https://github.com/AmjadAteq/project/blob/main/3%20(2).png" width="500" height="300" />
 
