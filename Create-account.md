@@ -11,13 +11,13 @@
 ## How to create an account:
 1.Click on user type "**نوع المستخدم**". 
   
-<img src="https://github.com/AmjadAteq/project/blob/main/%D9%86%D8%B5%20%D9%81%D9%82%D8%B1%D8%AA%D9%83.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/%D9%86%D8%B5%20%D9%81%D9%82%D8%B1%D8%AA%D9%83.png" width="500" height="300" /> 
+<img src="https://github.com/AmjadAteq/project/blob/main/%D9%86%D8%B5%20%D9%81%D9%82%D8%B1%D8%AA%D9%83.png" src="https://github.com/AmjadAteq/project/blob/main/%D9%86%D8%B5%20%D9%81%D9%82%D8%B1%D8%AA%D9%83.png" width="500" height="300" /> 
 
 ***
 
 2. Choose the option that best describes you.
 
-<img src="https://github.com/AmjadAteq/project/blob/main/2.png" data-canonical-src="https://github.com/AmjadAteq/project/blob/main/2.png" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/2.png" src="https://github.com/AmjadAteq/project/blob/main/2.png" width="500" height="300" />
 
 ***
 
