@@ -19,6 +19,7 @@ If you have any questions you may find it here, or as simple as just contact us.
       
 
 **more details:**
+   
 
 1. All members from within the university can only register on the website using their university email and some personal information.
 
