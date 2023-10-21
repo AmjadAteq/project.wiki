@@ -45,13 +45,13 @@ if you want to book a hall. this page will help you on how to book the hall, the
 
 ***
 
-7. click on the party requesting the booking.
+7. Click on the party requesting the booking.
 
 <img src="https://github.com/AmjadAteq/project/blob/main/6400C339-2919-4FA1-B0B4-5FACB4B732AF.jpeg" width="500" height="300" />
 
 ***
 
-8. write your name.
+8. Write your name.
 
 <img src="https://github.com/AmjadAteq/project/blob/main/96464467-964B-4B4D-B0CD-EE4793EB2511.jpeg" width="500" height="300" />
 
