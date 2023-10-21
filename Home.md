@@ -3,7 +3,7 @@
 
 
 ## Overview
-A website that allows the user booking of event halls at Umm Al-Qura University displays advertisements, and evaluates the halls 
+A website that allows the user booking of event halls at Umm Al-Qura University. It displays advertisements and evaluates the halls 
 of the umm Al Qura University and lets the user request additions for the event hall etc.
 
 ## Detailed Overview    
