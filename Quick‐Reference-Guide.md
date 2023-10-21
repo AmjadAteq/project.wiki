@@ -9,7 +9,7 @@ First of all, you must be a part of the UQU community, which means you should us
 
 For example, Request Booking is just access for managers and employees, the main goal of it is to reserve the hall and publish event content access for managers, employees, and students the main goal is to publish your event and Display it on the main page, evaluate hall access for employees and students the main goal of it to Evaluate the hall and make it better,  Submit Volunteer access for students, and volunteer the goal is to Add volunteers. 
 If you have any questions you may find it here, or as simple as just contact us.     
-<img src="https://github.com/AmjadAteq/project/blob/main/DetailsAfterEditing.png" src="https://github.com/AmjadAteq/project/blob/main/DetailsAfterEditing.png" width="1000" height="600" /> 
+<img src="https://github.com/AmjadAteq/project/blob/main/Details.AfterEditingEndBold.drawio.png" src="https://github.com/AmjadAteq/project/blob/main/Details.AfterEditingEndBold.drawio.png" width="1000" height="600" /> 
 
 
 ***
