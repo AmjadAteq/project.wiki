@@ -23,6 +23,8 @@ If you have some troubles before the event date, you can cancel the booking. Thi
  
 3. You may enter the reason for the deletion.
 <img src="https://github.com/AmjadAteq/project/blob/main/cancel%20(2).png" width="500" height="300" />    
+
+***  
  
         
 4. Click on the submit button **"ارسال"**.     
@@ -40,7 +42,7 @@ If there is a booking, it will be canceled.
 ## Example      
 <img src="https://github.com/AmjadAteq/project/blob/main/cancel.png" width="500" height="300" />   
 
-## For more information   
+## Graphical representation          
 <img src="https://github.com/AmjadAteq/project/blob/main/RaneemSmartArt12.png" width="500" height="300" /> 
 
 ***   
