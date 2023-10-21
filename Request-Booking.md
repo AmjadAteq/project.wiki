@@ -88,6 +88,6 @@ An official booking will be made in your name for the hall.
 ## Example 
 <img src="https://github.com/AmjadAteq/project/blob/main/BD3027FA-D161-404C-8D4F-1CB5C1E180B1.jpeg" width="500" height="700" />    
 
-## For more information   
+## Graphical representation   
 <img src="https://github.com/AmjadAteq/project/blob/main/How%20to%20Request%20Booking.png" width="500" height="900" />    
 
