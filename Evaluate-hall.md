@@ -9,7 +9,7 @@ If you attended a course, then you can evaluate it. This page will help you on h
 * You must attend the entire course.
 
 ## How to Evaluate Hall:
-1. Click on Hall evaluation **"تقييم القاعات"**.
+1. Click on hall evaluation **"تقييم القاعات"**.
 <img src="https://github.com/AmjadAteq/project/blob/main/B0ECA99C-4805-4B8B-BC85-7DE351057836.jpeg" width="500" height="300" />
 
 ***
