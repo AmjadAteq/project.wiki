@@ -21,4 +21,7 @@ Each type has specific tasks that they can do, such as booking halls, canceling 
 You can watch the **video** below to get more information:      
 
 [<img src="https://img.youtube.com/vi/40ViPM6LaV4/0.jpg" width="600"
-height="400"/>](https://www.youtube.com/watch?v=40ViPM6LaV4)  
+height="400"/>](https://www.youtube.com/watch?v=40ViPM6LaV4)     
+
+[Contact us](mailto:Ran.bokhari21@gmail.com)  |  [About us](https://github.com/AmjadAteq/project/files/13059933/AboutUs.pdf)
+ | [FAQs](https://github.com/AmjadAteq/project/wiki/Frequently-Asked-Questions-(FAQs)) <img  align="right" src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20135048.png" width="60" height="60" />
