@@ -15,42 +15,27 @@ If you want to see the hall bookings, this page will help you to know how to dis
 
 *** 
 
-2. Choose if you want to see the bookings as a [table](#How-to-see-booking-using-table) or by [search](#How-to-see-booking-using-search).
-    
+2. Choose if you want to see the bookings as a:
+   - Table:    
+       1. Choose the table icon.   
 
-<img src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20174039.png"  width="500" height="300" /> 
-
-
+       <img src="https://github.com/AmjadAteq/project/blob/main/seeT1.png" width="500" height="300" /> 
  
+       2. You will be directed to the table page.   
 
-### How to see bookings using a table:    
-1. Choose the table icon.   
-
-<img src="https://github.com/AmjadAteq/project/blob/main/seeT1.png" width="500" height="300" /> 
-
-***
-  
- 
-2. You will be directed to the table page.   
-
-<img src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20174103.png" width="500" height="300" />   
+        <img src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20174103.png" width="500" height="300" />   
  
 
 
-
-
-### How to see booking using search:    
-1. Choose the search icon.   
+    - Search:    
+       1. Choose the search icon.   
  
-
-<img src="https://github.com/AmjadAteq/project/blob/main/seeS1.png"  width="500" height="300" />     
-
-***
+        <img src="https://github.com/AmjadAteq/project/blob/main/seeS1.png"  width="500" height="300" />     
 
       
-2. Write the hall name.     
+       2. Write the hall name.     
 
-<img src="https://github.com/AmjadAteq/project/blob/main/seeS2.png"  width="500" height="300" />   
+       <img src="https://github.com/AmjadAteq/project/blob/main/seeS2.png"  width="500" height="300" />   
  
 ## Result
 - If it is a table: The table will display the hall name, course name, date, and time for two weeks.
