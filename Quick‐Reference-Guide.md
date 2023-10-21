@@ -17,7 +17,7 @@ If you have any questions you may find it here, or as simple as just contact us.
 
 ## Commands: 
 
-**Here you will find a graphic:**
+** Graphical representation:**
     
 <img src="https://github.com/AmjadAteq/project/blob/main/1.png" src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="1200" />                   
  
