@@ -13,6 +13,7 @@
 | Encounter | To experience something.  |    
 | Internal | Existing or occurring within an organization.  |    
 | Prerequisites | Something that must exist or happen before something else can happen or be done. |   
+| Representation | The description or portrayal of someone or something in a particular way. |   
 | Requirements | A thing that is needed or wanted.  |    
 | Volunteer | A person who does a job without being paid for it.  |        
 
