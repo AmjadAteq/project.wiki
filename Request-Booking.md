@@ -75,7 +75,7 @@ if you want to book a hall. this page will help you on how to book the hall, the
 
 ***
 
-12. click on the submit button **"ارسال"**.
+12. Click on the submit button **"ارسال"**.
 
 <img src="https://github.com/AmjadAteq/project/blob/main/3C4C3C48-E345-441B-90CD-5648A188A716.jpeg" width="500" height="300" />
 
