@@ -8,7 +8,7 @@ of the umm Al Qura University and lets the user request additions for the event 
 
 ## Detailed Overview    
  
-On halls booking, we distribute users into four types:     
+On Halls Booking, we distribute users into four types:     
 * [Student](https://github.com/AmjadAteq/project/wiki/Student).      
 * [Volunteer](https://github.com/AmjadAteq/project/wiki/Volunteer).    
 * [Employees](https://github.com/AmjadAteq/project/wiki/employee).        
