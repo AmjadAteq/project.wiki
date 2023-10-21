@@ -1,6 +1,6 @@
 [Home](https://github.com/AmjadAteq/project/wiki) | [Student](https://github.com/AmjadAteq/project/wiki/Student) | [Volunteer](https://github.com/AmjadAteq/project/wiki/Volunteer) | [Employee](https://github.com/AmjadAteq/project/wiki/Employee) | [Manager](https://github.com/AmjadAteq/project/wiki/Manager) | [TOC](https://github.com/AmjadAteq/project/wiki/Table-of-content-(TOC)) [<img  align="right"  src="https://github.com/AmjadAteq/project/blob/main/logooo.jpg"/>](https://github.com/AmjadAteq/project/wiki/)<img  align="right"  src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20135048.png" width="60" height="60" />  
 
-<img src="https://github.com/AmjadAteq/project/blob/main/DetailsAfterEditing.png" src="https://github.com/AmjadAteq/project/blob/main/DetailsAfterEditing.png" width="1000" height="600" />     
+    
 
 ## Main purpose:   
 
@@ -8,7 +8,8 @@ The purpose of our documentation is to make it easier for the user to use the so
 First of all, you must be a part of the UQU community, which means you should use your official email, there is different access for each task for the employees, students, managers, and even volunteers. 
 
 For example, Request Booking is just access for managers and employees, the main goal of it is to reserve the hall and publish event content access for managers, employees, and students the main goal is to publish your event and Display it on the main page, evaluate hall access for employees and students the main goal of it to Evaluate the hall and make it better,  Submit Volunteer access for students, and volunteer the goal is to Add volunteers. 
-If you have any questions you may find it here, or as simple as just contact us.
+If you have any questions you may find it here, or as simple as just contact us.     
+<img src="https://github.com/AmjadAteq/project/blob/main/DetailsAfterEditing.png" src="https://github.com/AmjadAteq/project/blob/main/DetailsAfterEditing.png" width="1000" height="600" /> 
 
 
 ***
@@ -47,7 +48,7 @@ If you have any questions you may find it here, or as simple as just contact us.
 
 11. When sending a cancellation request, if there is a booking will be deleted.
 
-12. If you want to add supplies to the hall, select from additional request. 
+12. If you want to add supplies to the hall, select from additional requests. 
 
 13. Statistics for booking information can be viewed by the administrator.
 
