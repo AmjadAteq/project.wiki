@@ -77,7 +77,7 @@
 ## Result
 - Your account has been created successfully.   
 - **Can not create an account**:  
-     - If you are not From the university, a message will appear (you cannot create an account ).      
+     - If you are not from the university, a message will appear (you cannot create an account ).      
      - if you enter an account that is already signed in, a message will appear containing (you have already created an account before).  
 
 
