@@ -58,4 +58,9 @@ If you want to see the hall bookings, this page will help you to know how to dis
 
  
 ## Example
-<img src="https://github.com/AmjadAteq/project/blob/main/9D1C177E-1DFC-47E9-9E2A-9F6B9A7B4695.jpeg"  width="500" height="300" />  
+<img src="https://github.com/AmjadAteq/project/blob/main/9D1C177E-1DFC-47E9-9E2A-9F6B9A7B4695.jpeg"  width="500" height="300" />    
+
+***    
+
+[Contact us](mailto:Ran.bokhari21@gmail.com)  |  [About us](https://github.com/AmjadAteq/project/files/13059933/AboutUs.pdf)
+ | [FAQs](https://github.com/AmjadAteq/project/wiki/Frequently-Asked-Questions-(FAQs)) <img  align="right" src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20135048.png" width="60" height="60" />
