@@ -1,7 +1,7 @@
 [Home](https://github.com/AmjadAteq/project/wiki) | [Student](https://github.com/AmjadAteq/project/wiki/Student) | [Volunteer](https://github.com/AmjadAteq/project/wiki/Volunteer) | [Employee](https://github.com/AmjadAteq/project/wiki/Employee) | [Manager](https://github.com/AmjadAteq/project/wiki/Manager) | [TOC](https://github.com/AmjadAteq/project/wiki/Table-of-content-(TOC)) [<img  align="right"  src="https://github.com/AmjadAteq/project/blob/main/logooo.jpg"/>](https://github.com/AmjadAteq/project/wiki/)<img  align="right"  src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20135048.png" width="60" height="60" />   
 
 ## Overview    
-It is one of the users types who will use this website. Only the manager of the Booking Halls Department at Umm Al-Qura University belongs to this type.  
+It is one of the users types who will use this website. Only the manager of the Halls Booking department at Umm Al-Qura University belongs to this type.  
 
 ## Detailed Overview    
 The manager can only do 8 tasks:
@@ -15,7 +15,7 @@ The manager can only do 8 tasks:
 * [See Booking](https://github.com/AmjadAteq/project/wiki/See-Booking)   
 
 ## Example    
-Manager of the Booking Halls Department at Umm Al-Qura University     
+Manager of the Halls Booking department at Umm Al-Qura University     
 
 ***    
 
