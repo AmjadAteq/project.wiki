@@ -2,7 +2,7 @@
 
 ## Overview
 
-if you want to book a hall. this page will help you on how to book the hall, the results, and an example.
+if you are an employee or a manager, you can book a hall. this page will help you on how to book the hall, the results, and an example.
 
 ## Prerequisites 
 
