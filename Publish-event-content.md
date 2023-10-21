@@ -49,7 +49,7 @@ If you have an event, you can add advertisements. This page will help you to kno
   
    
  
-6. Click send "****ارسال****".  
+6. Click on submit "****ارسال****".  
 
 <img src="https://github.com/AmjadAteq/project/blob/main/3FCA6922-D5C7-4B72-9DBA-D1F99BDA3D47.jpeg" width="500" height="300" />   
  
