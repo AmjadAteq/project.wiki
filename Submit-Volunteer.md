@@ -23,7 +23,9 @@ If you are a student, then you can become a volunteer. This page will help you w
 3. Choose your preferred way to contact.
 
 <img src="https://github.com/AmjadAteq/project/blob/main/2EE8DF31-2BF0-44A6-948D-63DFA7A8AB34.jpeg" src="https://github.com/AmjadAteq/project/blob/main/confirm.png" width="500" height="300" />   
+
 ***
+
 
 4. Write your number or email.
 
