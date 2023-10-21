@@ -4,7 +4,7 @@
 It is one of the users types who will use this website. Every volunteer student at one of the events belongs to this type.
 
 ## Detailed Overview
-The Volunteer can only do one task:           
+The volunteer can only do one task:           
 * [Submit Volunteer](https://github.com/AmjadAteq/project/wiki/Submit-Volunteer)      
 
 ## Example
