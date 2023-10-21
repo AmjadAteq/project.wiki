@@ -12,7 +12,8 @@
 | External | Belonging to or forming the outer surface or structure of something |      
 | Encounter | To experience something.  |    
 | Internal | Existing or occurring within an organization.  |    
-| Prerequisites | Something that must exist or happen before something else can happen or be done. |   
+| Prerequisites | Something that must exist or happen before something else can happen or be done. | 
+| Primarily | In the first instance, at first, originally |  
 | Representation | The description or portrayal of someone or something in a particular way. |   
 | Requirements | A thing that is needed or wanted.  |    
 | Volunteer | A person who does a job without being paid for it.  |        
