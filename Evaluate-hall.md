@@ -24,7 +24,7 @@ If you attended a course, then you can evaluate it. This page will help you on h
 
 ***
 
-4. Evaluate the conditioning within three options.
+4. Rate the conditioning within three options.
 <img src="https://github.com/AmjadAteq/project/blob/main/97F5B0C2-AE3A-41B9-A1F9-CF5B4DBCF5F3.jpeg" width="500" height="300" />
 
 ***
