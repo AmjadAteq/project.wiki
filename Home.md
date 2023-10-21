@@ -12,7 +12,7 @@ On Halls Booking, we distribute users into four types:
 * [Student](https://github.com/AmjadAteq/project/wiki/Student).      
 * [Volunteer](https://github.com/AmjadAteq/project/wiki/Volunteer).    
 * [Employees](https://github.com/AmjadAteq/project/wiki/employee).        
-* [Manger](https://github.com/AmjadAteq/project/wiki/Manger).
+* [Manger](https://github.com/AmjadAteq/project/wiki/Manager).
     
 Each type has specific tasks that they can do, such as booking halls, canceling the hall, evaluating the hall, etc. 
    
