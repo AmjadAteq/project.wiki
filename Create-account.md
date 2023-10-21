@@ -67,7 +67,7 @@
 
 ***
 
-11. Click on creat "**انشاء**".
+11. Click on create "**انشاء**".
  
 <img src="https://github.com/AmjadAteq/project/blob/main/11.png" src="https://github.com/AmjadAteq/project/blob/main/11.png" width="500" height="300" />
 
