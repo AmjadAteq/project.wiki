@@ -2,7 +2,7 @@
 
 
 ## overview 
- If you are a part of the university. This page will help you to know how to create an account, the results, and an example.
+ If you are a part of the university, then you create an account. This page will help you to know how to create an account, the results, and an example.
 
 ## Prerequisites
 - You must be part of the university.
