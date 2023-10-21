@@ -22,7 +22,7 @@ The image below shows the permissions of each type of user:
 **Graphical representation:**
     
 <img src="https://github.com/AmjadAteq/project/blob/main/1.png" src="https://github.com/AmjadAteq/project/blob/main/1.png" width="500" height="1200" />                   
- 
+ <br>
 <img src="https://github.com/AmjadAteq/project/blob/main/Coommandd.png" src="https://github.com/AmjadAteq/project/blob/main/Coommandd.png" width="500" height="800" />    
       
 **For more details:**
