@@ -3,8 +3,8 @@
 
 
 ## Overview
-Website that allows the user booking of event halls at Umm Al-Qura University, displays advertisements and evaluate the halls 
-of the umm Al Qura University and lets the user request additions for event hall etc.
+A website that allows the user booking of event halls at Umm Al-Qura University displays advertisements, and evaluates the halls 
+of the umm Al Qura University and lets the user request additions for the event hall etc.
 
 ## Detailed Overview    
  
@@ -14,7 +14,7 @@ On halls booking, we distribute users into four types:
 3. [Employees](https://github.com/AmjadAteq/project/wiki/employee).        
 4. [Manger](https://github.com/AmjadAteq/project/wiki/Manger).
     
-Each type has specific tasks that they can do, such as: booking halls, canceling the hall, evaluating the hall, etc. 
+Each type has specific tasks that they can do, such as booking halls, canceling the hall, evaluating the hall, etc. 
    
 
 ## Example  
