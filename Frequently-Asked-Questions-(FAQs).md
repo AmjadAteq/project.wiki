@@ -7,7 +7,7 @@ Below you will find answers to the most asked questions on Halls Booking.
 ## FAQs  
    
 **Q** \ What is halls booking?   
-  **A** \ It is a website that allows UQU users to book a hall, evaluate the hall, volunteer for an event and much more.
+  **A** \ It is a website that allows UQU users to book a hall, evaluate the hall, volunteer for an event, and much more.
 
 ***
 **Q** \ How do I create an account in halls booking?   
@@ -21,15 +21,15 @@ Below you will find answers to the most asked questions on Halls Booking.
 ***
 
 **Q** \ Why can I not create an account?   
-  **A** \ You must be part of Umm Al-Qura university , if you are not then you can not create an account.  
+  **A** \ You must be part of Umm Al-Qura University, if you are not then you can not create an account.  
 
 ***  
-**Q** \ how can I book a hall ?   
+**Q** \ How can I book a hall?   
   **A** \ [Click here](https://github.com/AmjadAteq/project/wiki/Request-Booking) to see the steps of booking a hall.  
 
 ***   
 **Q** \ How will I know if my booking is confirmed?   
-  **A** \ A message will be sent to the you that the booking is accepted.  
+  **A** \ A message will be sent to you that the booking is accepted.  
 
 ***  
 **Q** \ Can I cancel a booking?   
@@ -52,7 +52,7 @@ Below you will find answers to the most asked questions on Halls Booking.
   **A** \ Yes.
   
   
-**Note:** if you can not find an answer to your question or have a problem [click here](mailto:Ran.bokhari21@gmail.com) to contact us       
+**Note:** If you can not find an answer to your question or have a problem [click here](mailto:Ran.bokhari21@gmail.com) to contact us       
 
 ***    
 
