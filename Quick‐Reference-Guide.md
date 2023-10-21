@@ -4,11 +4,13 @@
 
 ## Main purpose:   
 
-The purpose of our documentation is to make it easier for the user to use the software (booking of event halls at Umm Al-Qura University) such as Request Booking, Publish event content, Submit Volunteers, etc.
-First of all, you must be a part of the UQU community, which means you should use your official email, there is different access for each task for the employees, students, managers, and even volunteers. 
+Our documentation aims to make using the software (booking event halls at Umm Al-Qura University) easier. It includes tasks like Request Booking, Publishing Event Content, Submitting Volunteers, and more. To use the website, you must be part of the UQU community and use your official email. Access varies for employees, students, managers, and even volunteers.
+For example, Request Booking is for managers and employees, primarily for booking halls. Publishing event content is open to managers, employees, and students, mainly for showcasing events on the main page. Evaluating halls is for employees and students, aimed at improving hall quality. Submitting Volunteer requests is available for students and volunteers to add volunteers.
+For any questions, you can find answers here or easily [contact us](mailto:Ran.bokhari21@gmail.com).      
 
-For example, Request Booking is just access for managers and employees, the main goal of it is to reserve the hall and publish event content access for managers, employees, and students the main goal is to publish your event and Display it on the main page, evaluate hall access for employees and students the main goal of it to Evaluate the hall and make it better,  Submit Volunteer access for students, and volunteer the goal is to Add volunteers. 
-If you have any questions you may find it here, or as simple as just contact us.     
+
+The image below shows the permissions of each type of user:    
+
 <img src="https://github.com/AmjadAteq/project/blob/main/Details.AfterEditingEndBold.drawio.png" src="https://github.com/AmjadAteq/project/blob/main/Details.AfterEditingEndBold.drawio.png" width="1000" height="600" /> 
 
 
@@ -28,7 +30,7 @@ If you have any questions you may find it here, or as simple as just contact us.
 
 2. To book a hall:   
      *  You can see the available bookings and choose from them.  
-     *  fill out the hall booking request form by adding the information that suits your requirements.
+     *  Fill out the hall booking request form by adding the information that suits your requirements.
 
 3. The requested booking request will be approved by the administrator.
 
