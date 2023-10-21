@@ -22,7 +22,7 @@ The image below shows the permissions of each type of user:
 **Graphical representation:**
     
               
-  <img src="https://github.com/AmjadAteq/project/blob/main/1.png" src="https://github.com/AmjadAteq/project/blob/main/1.png" width="600" height="900" /> 
+  <img src="https://github.com/AmjadAteq/project/blob/main/Create%20an%20account.png" src="https://github.com/AmjadAteq/project/blob/main/Create%20an%20account.png" width="600" height="900" /> 
       
 **For more details:**
 1. All members from within the university can only register on the website using their university email and some personal information.
