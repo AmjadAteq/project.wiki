@@ -45,4 +45,9 @@ Your rating will be saved and followed up.
 
 ## Example 
 
-<img src="https://github.com/AmjadAteq/project/blob/main/340B418B-60D6-42E9-935B-4EC0EE0ACDEE.jpeg" width="500" height="300" />
+<img src="https://github.com/AmjadAteq/project/blob/main/340B418B-60D6-42E9-935B-4EC0EE0ACDEE.jpeg" width="500" height="300" />      
+
+***    
+
+[Contact us](mailto:Ran.bokhari21@gmail.com)  |  [About us](https://github.com/AmjadAteq/project/files/13059933/AboutUs.pdf)
+ | [FAQs](https://github.com/AmjadAteq/project/wiki/Frequently-Asked-Questions-(FAQs)) <img  align="right" src="https://github.com/AmjadAteq/project/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-11%20135048.png" width="60" height="60" />
