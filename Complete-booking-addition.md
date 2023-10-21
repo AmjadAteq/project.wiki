@@ -51,7 +51,7 @@ If you booked a hall, you can ask for additional things for your event. This pag
 ***
   
   
-8. Click send "****ارسال****".    
+8. Click submit "****ارسال****".    
 
 
 
